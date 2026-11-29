@@ -148,5 +148,13 @@
   "portada": "portadas/P042_portada.png",
   "ogY": 322,
   "descripcion": "Un prompt por riesgo para que Claude Code revise tu app antes de vender: edad en el registro, fuentes de Google, grabación de sesiones, correos sin baja, renovación en California y agente DMCA."
+ },
+ {
+  "slug": "plugins",
+  "palabra": "PLUGINS",
+  "reel": "A3D01",
+  "portada": "portadas/A3D01_portada.png",
+  "ogY": 300,
+  "descripcion": "Cuatro complementos gratis para las cuatro manías de Claude Code: Code Simplifier, ccusage, Serena y Superpowers, con el comando para instalar cada uno."
  }
 ]
