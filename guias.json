@@ -156,5 +156,29 @@
   "portada": "portadas/A3D01_portada.png",
   "ogY": 300,
   "descripcion": "Cuatro complementos gratis para las cuatro manías de Claude Code: Code Simplifier, ccusage, Serena y Superpowers, con el comando para instalar cada uno."
+ },
+ {
+  "slug": "guia",
+  "palabra": "GUIA",
+  "reel": "P043",
+  "portada": "portadas/P043_portada.png",
+  "ogY": 300,
+  "descripcion": "Instala ECC, la configuración de Claude Code que ganó un hackathon de Anthropic, sin duplicar nada y gastando menos en tokens."
+ },
+ {
+  "slug": "demo",
+  "palabra": "DEMO",
+  "reel": "P044",
+  "portada": "portadas/P044_portada.png",
+  "ogY": 300,
+  "descripcion": "Arma el embudo de tu app: un video de venta en 5 partes, una página de un solo botón y las cuentas, con un prompt por paso."
+ },
+ {
+  "slug": "forma",
+  "palabra": "FORMA",
+  "reel": "P045",
+  "portada": "portadas/P045_portada.png",
+  "ogY": 300,
+  "descripcion": "Qué forma de casa le queda a tu terreno (esquina, medianeras, angosto, pendiente), con prompts para pensar la distribución."
  }
 ]
