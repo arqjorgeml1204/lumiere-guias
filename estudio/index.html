@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía ESTUDIO · 3 skills gratis para hacer videos animados con Claude Code · Lumière Autómata</title>
+<meta name="description" content="Tres skills gratis para que Claude Code haga videos animados: la película (Lemo-Opuscar), el 3D (Blender Skills) y el sonido (earshot).">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía ESTUDIO · 3 skills gratis para hacer videos animados con Claude Code"><meta property="og:description" content="Tres skills gratis para que Claude Code haga videos animados: la película (Lemo-Opuscar), el 3D (Blender Skills) y el sonido (earshot).">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/estudio/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste ESTUDIO</span></header>
+<h1>Guía ESTUDIO · 3 skills gratis para hacer videos animados con Claude Code</h1>
+<article><p>Lo que te mando por DM cuando comentas <strong>ESTUDIO</strong>. Son tres proyectos gratis y de código abierto: uno hace la película, otro maneja Blender y otro pone el sonido. Instálalos de uno en uno y prueba cada uno con un video corto antes de juntarlos.</p>
+<p>Antes de empezar, pega esto una vez en Claude Code:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Voy a instalar tres herramientas para hacer videos animados contigo: Lemo-Opuscar, Blender Skills y earshot. Antes de cada una:
+1) dime en una frase qué hace y qué necesita mi computadora (Python, Node.js, Blender, uv);
+2) revisa qué tengo instalado y dime cómo instalar lo que falte, sin instalarlo tú;
+3) no toques archivos de mi proyecto sin preguntarme.</code></pre></div>
+<h2 id="1">1 · La película → Lemo-Opuscar</h2>
+<p>99 estilos de película (pizarrón, acuarela, anime de los 80, neón…). Le das una historia en una frase y el agente la dirige, la dibuja con código, le pone narración y música. Sin generador de video: todo sale de código. Galería con un corto de muestra por estilo: <a href="https://lemomo-ai.github.io/lemo-opuscar/" target="_blank" rel="noopener">https://lemomo-ai.github.io/lemo-opuscar/</a></p>
+<p>En tu terminal:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>claude plugin marketplace add lemomo-ai/lemo-opuscar
+claude plugin install lemo-opuscar@lemolab</code></pre></div>
+<p>Primer video (sube el esfuerzo con <code>/effort high</code>):</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Haz una película de 30 segundos en estilo watercolor, vertical 1080x1920, sobre cómo arrancó mi negocio. Antes de renderizar, enséñame el storyboard.</code></pre></div>
+<h2 id="2">2 · El 3D → Blender Skills</h2>
+<p>94 skills para que Claude maneje Blender por ti: modelado, materiales, iluminación, escenas, estilos de arte y exportación. Trabaja con Blender MCP, así que necesitas Blender abierto. Sitio: <a href="https://blender-skills.vercel.app/" target="_blank" rel="noopener">https://blender-skills.vercel.app/</a></p>
+<ol>
+<li>Instala Blender (3.0 o más nuevo) y uv.</li>
+<li>En Blender instala el complemento de BlenderMCP (<code>addon.py</code> de <a href="https://github.com/ahujasid/blender-mcp" target="_blank" rel="noopener">https://github.com/ahujasid/blender-mcp</a>), abre la pestaña <strong>BlenderMCP</strong> con la tecla N y pulsa <strong>Connect to Claude</strong>.</li>
+<li>En tu terminal, dentro de tu proyecto:</li>
+</ol>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>git clone https://github.com/arjun988/blender-skills.git
+claude mcp add blender cmd /c uvx --python 3.11 blender-mcp</code></pre></div>
+<ol start="4">
+<li>Copia la carpeta <code>blender-skills/.claude/skills</code> dentro de la carpeta <code>.claude</code> de tu proyecto.</li>
+</ol>
+<p>Primer encargo:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Con Blender, arma una escena isométrica de un escritorio con una computadora, una lámpara y una planta, luz cálida de atardecer. Dime qué skill vas a usar antes de empezar.</code></pre></div>
+<h2 id="3">3 · El sonido → earshot</h2>
+<p>Le da oídos a Claude: escucha un archivo y te dice qué suena y en qué segundo, y saca efectos de un catálogo de 922 sonidos hechos con código. Corre en tu computadora (CPU), sin internet para generar. Escucha todos los sonidos: <a href="https://leonxlnx.github.io/earshot-site/" target="_blank" rel="noopener">https://leonxlnx.github.io/earshot-site/</a></p>
+<p>En Claude Code:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>/plugin marketplace add Leonxlnx/earshot
+/plugin install earshot@earshot</code></pre></div>
+<p>Para usarlo con tu video:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Escucha la pista de audio de mi video, dime segundo a segundo dónde faltan efectos y propón uno del catálogo de earshot para cada momento. No mezcles nada hasta que yo apruebe la lista.</code></pre></div>
+<h2 id="juntos">Juntos</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Con Lemo-Opuscar haz un video de 30 segundos sobre &lt;tu tema&gt;; si una escena necesita 3D, ármala en Blender; al final usa earshot para revisar el sonido y proponer efectos. Enséñame el storyboard y la lista de efectos antes de renderizar.</code></pre></div>
+<p>Fuentes (consultadas el 05-dic-2026): README de <a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank" rel="noopener">https://github.com/lemomo-ai/lemo-opuscar</a> · <a href="https://github.com/arjun988/blender-skills" target="_blank" rel="noopener">https://github.com/arjun988/blender-skills</a> y su guía de Blender MCP · <a href="https://github.com/Leonxlnx/earshot" target="_blank" rel="noopener">https://github.com/Leonxlnx/earshot</a>. Los tres son de código abierto; revisa la licencia de cada uno si vas a usar sus materiales en un producto comercial.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>
