@@ -196,5 +196,13 @@
   "portada": "portadas/P048_portada.png",
   "ogY": 980,
   "descripcion": "unslop: la skill gratis que encuentra las huellas del diseño hecho con IA en tu app y la rehace en nueve pasadas, como un diseñador."
+ },
+ {
+  "slug": "leads",
+  "palabra": "LEADS",
+  "reel": "P049",
+  "portada": "portadas/P049_portada.png",
+  "ogY": 980,
+  "descripcion": "Un prompt para Claude o tu IA favorita que te entrevista sobre cómo manejas tus leads y te dice qué mejorar primero, sin pedir datos de tus clientes."
  }
 ]
