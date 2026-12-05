@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía DISEÑO · unslop: que tu app deje de verse hecha con IA · Lumière Autómata</title>
+<meta name="description" content="unslop: la skill gratis que encuentra las huellas del diseño hecho con IA en tu app y la rehace en nueve pasadas, como un diseñador.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía DISEÑO · unslop: que tu app deje de verse hecha con IA"><meta property="og:description" content="unslop: la skill gratis que encuentra las huellas del diseño hecho con IA en tu app y la rehace en nueve pasadas, como un diseñador.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/diseno/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste DISEÑO</span></header>
+<h1>Guía DISEÑO · unslop: que tu app deje de verse hecha con IA</h1>
+<article><p>Lo que te mando por DM cuando comentas <strong>DISEÑO</strong>. unslop es una skill gratis para Claude Code (también funciona en Codex y Google Antigravity) que encuentra las huellas del diseño hecho con IA en tu app o tu página y la rehace pasada por pasada, como un diseñador. Funciona con Next.js, React, Vue, Svelte, Tailwind o HTML y CSS, en dashboards, apps y landing pages, y hasta en un sitio en vivo con solo el link.</p>
+<h2 id="1">1 · Instálala</h2>
+<p>En tu terminal (queda en todos tus proyectos):</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>claude plugin marketplace add heydamir/unslop
+claude plugin install unslop@heydamir</code></pre></div>
+<p>¿Solo en un proyecto? Corre el <code>install</code> desde la carpeta de ese proyecto y agrega <code>--scope local</code>.</p>
+<p>Para revisar un sitio en vivo por su link, instala también Playwright en tu proyecto:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>npm install -D playwright
+npx playwright install chromium</code></pre></div>
+<h2 id="2">2 · Córrela sobre tu app</h2>
+<p>Abre Claude Code en tu proyecto y escribe:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>/unslop la pantalla principal de mi app</code></pre></div>
+<p>O con un link:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>/unslop https://tu-sitio.com</code></pre></div>
+<h2 id="3">3 · Qué va a hacer (en este orden)</h2>
+<ol>
+<li><strong>Auditoría:</strong> te lista cada huella de diseño hecho con IA y dónde está: degradados morados, brillos, etiquetas con emoji, textos que gritan, espacios disparejos.</li>
+<li><strong>Dirección:</strong> te propone un carácter, un color y un detalle propio sacados de tu producto. <strong>Revísala antes de decir que sí.</strong></li>
+<li><strong>Nueve pasadas:</strong> espacios, color, íconos, textos, tipografía, acomodo, detalles, imágenes y movimiento.</li>
+<li><strong>Imágenes (opcional):</strong> si tu portada necesita una escena, la puede generar con fal, Replicate, OpenAI o Higgsfield. Te enseña el prompt y te pregunta antes de cada imagen que cueste.</li>
+</ol>
+<p>Prompt de arranque para que trabaje con calma:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Usa /unslop en mi página de inicio. Primero dame solo la auditoría y la dirección que propones, con 2 opciones de color. No cambies ningún archivo hasta que yo apruebe una. Después haz las pasadas de una en una y enséñame el antes y el después de cada una.</code></pre></div>
+<h2 id="ojo">Ojo</h2>
+<ul>
+<li>Trabaja sobre una rama de git o una copia, para poder regresar si algo no te gusta.</li>
+<li>Si un servicio de imágenes te pide una llave (API key), ponla tú en tu configuración. Nunca la pegues en el chat.</li>
+</ul>
+<p>Fuente (consultada el 05-dic-2026): <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">https://github.com/heydamir/unslop</a> (26,5 mil estrellas, licencia CC BY 4.0, de Damir Sokolovsky).</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>

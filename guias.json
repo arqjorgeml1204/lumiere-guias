@@ -188,5 +188,13 @@
   "portada": "portadas/P047_portada.png",
   "ogY": 980,
   "descripcion": "Tres skills gratis para que Claude Code haga videos animados: la película (Lemo-Opuscar), el 3D (Blender Skills) y el sonido (earshot)."
+ },
+ {
+  "slug": "diseno",
+  "palabra": "DISEÑO",
+  "reel": "P048",
+  "portada": "portadas/P048_portada.png",
+  "ogY": 980,
+  "descripcion": "unslop: la skill gratis que encuentra las huellas del diseño hecho con IA en tu app y la rehace en nueve pasadas, como un diseñador."
  }
 ]
