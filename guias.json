@@ -180,5 +180,13 @@
   "portada": "portadas/P045_portada.png",
   "ogY": 300,
   "descripcion": "Qué forma de casa le queda a tu terreno (esquina, medianeras, angosto, pendiente), con prompts para pensar la distribución."
+ },
+ {
+  "slug": "estudio",
+  "palabra": "ESTUDIO",
+  "reel": "P047",
+  "portada": "portadas/P047_portada.png",
+  "ogY": 980,
+  "descripcion": "Tres skills gratis para que Claude Code haga videos animados: la película (Lemo-Opuscar), el 3D (Blender Skills) y el sonido (earshot)."
  }
 ]
