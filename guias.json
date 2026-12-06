@@ -204,5 +204,13 @@
   "portada": "portadas/P049_portada.png",
   "ogY": 980,
   "descripcion": "Un prompt para Claude o tu IA favorita que te entrevista sobre cómo manejas tus leads y te dice qué mejorar primero, sin pedir datos de tus clientes."
+ },
+ {
+  "slug": "magi",
+  "palabra": "MAGI",
+  "reel": "P050",
+  "portada": "portadas/P050_portada.png",
+  "ogY": 980,
+  "descripcion": "El flujo para armar una toma con cubos en Blender y pasársela a MAGI-2 como referencia, con un prompt para empezar."
  }
 ]
