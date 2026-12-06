@@ -212,5 +212,13 @@
   "portada": "portadas/P050_portada.png",
   "ogY": 980,
   "descripcion": "El flujo para armar una toma con cubos en Blender y pasársela a MAGI-2 como referencia, con un prompt para empezar."
+ },
+ {
+  "slug": "revisa",
+  "palabra": "REVISA",
+  "reel": "P051",
+  "portada": "portadas/P051_portada.png",
+  "ogY": 980,
+  "descripcion": "7 preguntas antes de aceptar el código que te da la IA y un prompt para que Claude te lo explique y te diga dónde puede fallar."
  }
 ]
