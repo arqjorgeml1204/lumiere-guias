@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía MAGI · de cubos en Blender a video con MAGI-2 · Lumière Autómata</title>
+<meta name="description" content="El flujo para armar una toma con cubos en Blender y pasársela a MAGI-2 como referencia, con un prompt para empezar.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía MAGI · de cubos en Blender a video con MAGI-2"><meta property="og:description" content="El flujo para armar una toma con cubos en Blender y pasársela a MAGI-2 como referencia, con un prompt para empezar.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/magi/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste MAGI</span></header>
+<h1>Guía MAGI · de cubos en Blender a video con MAGI-2</h1>
+<article><p>Lo que te mando por DM cuando comentas <strong>MAGI</strong>. Es el flujo para armar una toma con bloques en Blender y pasársela a <strong>MAGI-2</strong> (el modelo de video de Sand AI) como referencia, más un prompt para empezar.</p>
+<blockquote>
+<p>Datos consultados el 5 de diciembre de 2026. Los precios de los modelos de IA cambian seguido: revisa la página oficial antes de gastar.</p>
+</blockquote>
+<h2 id="que-es-magi-2">Qué es MAGI-2</h2>
+<ul>
+<li>Lo lanzó <strong>Sand AI</strong> el 24 de noviembre de 2026: video de hasta <strong>30 segundos en 1080p</strong>, a 25 cuadros por segundo, <strong>con sonido</strong> (voces con labios sincronizados, efectos, ambiente y música). Fuente: <a href="https://sand.ai/blog/magi-2/" target="_blank" rel="noopener">sand.ai/blog/magi-2</a>.</li>
+<li>Acepta <strong>referencias</strong>: hasta 10 imágenes, 5 videos y 5 audios por petición, y también edita video.</li>
+<li>En la tabla de <strong>imagen a video</strong> de <a href="https://artificialanalysis.ai/video/leaderboard/image-to-video" target="_blank" rel="noopener">Artificial Analysis</a> quedó en el lugar 1 (1163 puntos), justo arriba de Seedance 2.5 (1161). Ahí mismo lista el precio por API en 1080p: <strong>4,80 USD por minuto</strong> contra <strong>34,12 USD</strong> de Seedance 2.5 (unas 7 veces menos).</li>
+<li>Hay una versión más chica de pesos abiertos, <strong>MAGI-2 Preview</strong> (clips de 10 s, licencia Apache 2.0), en <a href="https://huggingface.co/sand-ai/MAGI-2-preview" target="_blank" rel="noopener">Hugging Face</a>. Para correrla en tu equipo necesitas una tarjeta de video muy grande.</li>
+</ul>
+<h2 id="el-flujo-paso-a-paso">El flujo, paso a paso</h2>
+<ol>
+<li><strong>Bloquea la toma en Blender.</strong> Solo cubos: calle, edificios y coches como cajas de colores. No pierdas tiempo en materiales; lo que importa es el movimiento y el encuadre.</li>
+<li><strong>Anima la cámara y los objetos.</strong> Pon llaves (I) al inicio y al final de cada coche y de la cámara. Una cámara baja y detrás del coche da sensación de persecución.</li>
+<li><strong>Revisa el encuadre</strong> con el visor en modo sólido (Z → Sólido). Lo que ves ahí es lo que la IA va a seguir.</li>
+<li><strong>Exporta el video.</strong> En Propiedades de salida elige FFmpeg → MPEG-4, 16:9, y renderiza con el motor Workbench (es casi instantáneo). Que dure lo mismo que el clip que quieres.</li>
+<li><strong>Súbelo como referencia</strong> en <a href="https://sand.ai" target="_blank" rel="noopener">sand.ai</a> y escribe el prompt (abajo). Si quieres un estilo de color, agrega también una imagen de referencia.</li>
+<li><strong>Ajusta y repite.</strong> Si la IA se aleja de tu toma, dilo en el prompt («sigue exactamente el movimiento de la cámara del video de referencia») o simplifica el bloqueo.</li>
+</ol>
+<h2 id="prompt-para-empezar">Prompt para empezar</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Usa el video de referencia como guía exacta de la cámara, el encuadre y el movimiento de los coches.
+Convierte los bloques en una escena realista de cine: el bloque rojo es un deportivo rojo brillante, el bloque azul es una patrulla con torreta encendida.
+Calle de una ciudad de noche, lluvia, asfalto mojado con reflejos de neón, edificios con ventanas iluminadas, niebla ligera.
+Sonido: motor acelerando, sirena que se acerca, lluvia y llantas sobre agua.
+Estilo: película de acción, colores cian y naranja, 1080p.</code></pre></div>
+<h2 id="cuanto-cuesta-cuenta-rapida">Cuánto cuesta (cuenta rápida)</h2>
+<p>Con el precio que lista Artificial Analysis (4,80 USD por minuto en 1080p): un clip de 10 s ≈ 0,80 USD y uno de 30 s ≈ 2,40 USD. Cada intento cuenta: haz pruebas cortas antes del clip largo.</p>
+<h2 id="cuidados">Cuidados</h2>
+<ul>
+<li>Usa solo modelos, marcas y personajes que sean tuyos o que tengas permiso de usar.</li>
+<li>No subas fotos o videos de personas sin su permiso.</li>
+<li>Lo que muestra el reel como «resultado» son <strong>ilustraciones conceptuales</strong>, no salidas de MAGI-2: el resultado real depende de tu bloqueo y de tu prompt.</li>
+</ul>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>
