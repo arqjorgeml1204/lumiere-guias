@@ -223,8 +223,8 @@
  },
  {
   "slug": "avance",
-  "palabra": "OBRA",
+  "palabra": "AVANCE",
   "reel": "P067",
-  "descripcion": "Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra, con evidencia y aviso a la oficina."
+  "descripcion": "Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra (residencial, comercial o industrial), con evidencia y aviso a la oficina."
  }
 ]

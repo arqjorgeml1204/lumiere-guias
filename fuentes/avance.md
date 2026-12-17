@@ -1,6 +1,6 @@
-# Guía OBRA · el agente que mueve tu programa de obra desde WhatsApp
+# Guía AVANCE · el agente que mueve tu programa de obra desde WhatsApp
 
-Lo que te mando por DM cuando comentas **OBRA** en el reel del programa que se actualiza a las 8 de la noche. Son 3 prompts para que **Claude Code** te arme el agente de avance, desde una prueba en tu computadora hasta conectarlo con tu WhatsApp.
+Lo que te mando por DM cuando comentas **AVANCE** en el reel del programa que se actualiza a las 8 de la noche. Son 3 prompts para que **Claude Code** te arme el agente de avance, desde una prueba en tu computadora hasta conectarlo con tu WhatsApp.
 
 ## Qué hace el agente
 Es el mismo flujo que ves en el reel:
@@ -10,6 +10,8 @@ Es el mismo flujo que ves en el reel:
 3. El residente toca la partida y escribe el **%**, por ejemplo 25.
 4. El agente anota el % y **la barra del Gantt avanza** en el panel de la oficina, con la hora y quién lo reportó.
 5. A la oficina le llega el aviso **«Cimbra 25 % · 4 fotos»**.
+
+**Sirve para cualquier tipo de obra**: residencial, comercial o industrial. El agente no sabe de casas ni de naves; solo lee las partidas de tu programa, así que una plaza comercial con 80 partidas funciona igual que una casa con 9.
 
 Cada % queda como **evidencia de obra**: la partida, el % de antes y el de ahora, las fotos, la fecha y el residente. Si alguien pregunta por qué se movió el programa, ahí está la respuesta.
 
@@ -40,7 +42,7 @@ Pantallas:
 - /panel: el programa de obra como Gantt (una barra por partida con su % lleno, línea de hoy, avance general, «actualizado a tal hora por tal residente») y la última evidencia con sus fotos. Que se actualice en vivo y que la barra se anime al cambiar.
 - /: las dos pantallas juntas en vertical 9:16, con el aviso como notificación arriba.
 
-Usa un programa de ejemplo de una casa con 9 partidas (trazo, cimentación, muros, castillos, cimbra de losa, armado, colado, instalaciones, muros de planta alta) y un residente de ejemplo. Escribe pruebas del flujo completo y córrelas antes de decirme que terminaste. Al final dime cómo lo abro y qué partes se cambian para usar WhatsApp y una base de datos de verdad.
+Usa un programa de ejemplo de mi tipo de obra (residencial, comercial o industrial: te digo cuál) con unas 9 partidas reales de ese tipo y un residente de ejemplo. Escribe pruebas del flujo completo y córrelas antes de decirme que terminaste. Al final dime cómo lo abro y qué partes se cambian para usar WhatsApp y una base de datos de verdad.
 ```
 
 ## Prompt 2 · tu programa de obra

@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Guía OBRA · el agente que mueve tu programa de obra desde WhatsApp · Lumière Autómata</title>
-<meta name="description" content="Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra, con evidencia y aviso a la oficina.">
+<title>Guía AVANCE · el agente que mueve tu programa de obra desde WhatsApp · Lumière Autómata</title>
+<meta name="description" content="Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra (residencial, comercial o industrial), con evidencia y aviso a la oficina.">
 <meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
-<meta property="og:title" content="Guía OBRA · el agente que mueve tu programa de obra desde WhatsApp"><meta property="og:description" content="Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra, con evidencia y aviso a la oficina.">
+<meta property="og:title" content="Guía AVANCE · el agente que mueve tu programa de obra desde WhatsApp"><meta property="og:description" content="Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra (residencial, comercial o industrial), con evidencia y aviso a la oficina.">
 
 <meta name="theme-color" content="#0B1220">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,9 +42,9 @@ footer a{color:var(--ink)}
 .lista li{margin:0 0 12px}
 .lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
 .lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
-<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste OBRA</span></header>
-<h1>Guía OBRA · el agente que mueve tu programa de obra desde WhatsApp</h1>
-<article><p>Lo que te mando por DM cuando comentas <strong>OBRA</strong> en el reel del programa que se actualiza a las 8 de la noche. Son 3 prompts para que <strong>Claude Code</strong> te arme el agente de avance, desde una prueba en tu computadora hasta conectarlo con tu WhatsApp.</p>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste AVANCE</span></header>
+<h1>Guía AVANCE · el agente que mueve tu programa de obra desde WhatsApp</h1>
+<article><p>Lo que te mando por DM cuando comentas <strong>AVANCE</strong> en el reel del programa que se actualiza a las 8 de la noche. Son 3 prompts para que <strong>Claude Code</strong> te arme el agente de avance, desde una prueba en tu computadora hasta conectarlo con tu WhatsApp.</p>
 <h2 id="que-hace-el-agente">Qué hace el agente</h2>
 <p>Es el mismo flujo que ves en el reel:</p>
 <ol>
@@ -54,6 +54,7 @@ footer a{color:var(--ink)}
 <li>El agente anota el % y <strong>la barra del Gantt avanza</strong> en el panel de la oficina, con la hora y quién lo reportó.</li>
 <li>A la oficina le llega el aviso <strong>«Cimbra 25 % · 4 fotos»</strong>.</li>
 </ol>
+<p><strong>Sirve para cualquier tipo de obra</strong>: residencial, comercial o industrial. El agente no sabe de casas ni de naves; solo lee las partidas de tu programa, así que una plaza comercial con 80 partidas funciona igual que una casa con 9.</p>
 <p>Cada % queda como <strong>evidencia de obra</strong>: la partida, el % de antes y el de ahora, las fotos, la fecha y el residente. Si alguien pregunta por qué se movió el programa, ahí está la respuesta.</p>
 <p><strong>Lo que ves en el reel es una demo de prueba</strong>: el WhatsApp está simulado en la pantalla, el programa es de ejemplo y las fotos son de ejemplo hechas con IA. El agente de la demo sigue pasos fijos, sin modelo de lenguaje: entiende el número de la lista, el nombre de la partida y el %. El aviso sale en la pantalla del panel; para que llegue al celular de la oficina hace falta el prompt 3.</p>
 <p><strong>Antes de empezar:</strong> no pegues en el chat nombres de tus clientes, teléfonos reales ni direcciones de obra. Para la prueba usa un programa de ejemplo o quítale los datos del cliente al tuyo.</p>
@@ -80,7 +81,7 @@ Pantallas:
 - /panel: el programa de obra como Gantt (una barra por partida con su % lleno, línea de hoy, avance general, «actualizado a tal hora por tal residente») y la última evidencia con sus fotos. Que se actualice en vivo y que la barra se anime al cambiar.
 - /: las dos pantallas juntas en vertical 9:16, con el aviso como notificación arriba.
 
-Usa un programa de ejemplo de una casa con 9 partidas (trazo, cimentación, muros, castillos, cimbra de losa, armado, colado, instalaciones, muros de planta alta) y un residente de ejemplo. Escribe pruebas del flujo completo y córrelas antes de decirme que terminaste. Al final dime cómo lo abro y qué partes se cambian para usar WhatsApp y una base de datos de verdad.</code></pre></div>
+Usa un programa de ejemplo de mi tipo de obra (residencial, comercial o industrial: te digo cuál) con unas 9 partidas reales de ese tipo y un residente de ejemplo. Escribe pruebas del flujo completo y córrelas antes de decirme que terminaste. Al final dime cómo lo abro y qué partes se cambian para usar WhatsApp y una base de datos de verdad.</code></pre></div>
 <h2 id="prompt-2-tu-programa-de-obra">Prompt 2 · tu programa de obra</h2>
 <p>Cuando la prueba funcione, carga tu programa (sin datos del cliente):</p>
 <div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Te paso mi programa de obra en Excel. Conviértelo al formato del programa de la demo: por cada partida, su nombre, un nombre corto de una palabra para el aviso, fecha de inicio, fecha de fin y % de avance actual. Si una fila no tiene fechas o el % no es un número, no la inventes: enlístamela para que yo la corrija. Agrega a mi residente al equipo con un teléfono de prueba. Después corre las pruebas otra vez y abre el panel para que vea mi Gantt.</code></pre></div>
