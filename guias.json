@@ -220,5 +220,11 @@
   "portada": "portadas/P051_portada.png",
   "ogY": 980,
   "descripcion": "7 preguntas antes de aceptar el código que te da la IA y un prompt para que Claude te lo explique y te diga dónde puede fallar."
+ },
+ {
+  "slug": "avance",
+  "palabra": "OBRA",
+  "reel": "P067",
+  "descripcion": "Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra, con evidencia y aviso a la oficina."
  }
 ]
