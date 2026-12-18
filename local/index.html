@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía LOCAL · corre modelos grandes en tu laptop con Magnitude · Lumière Autómata</title>
+<meta name="description" content="Cómo instalar Magnitude para correr modelos grandes en tu laptop y conectarlo a Claude Code, Codex o Cline.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía LOCAL · corre modelos grandes en tu laptop con Magnitude"><meta property="og:description" content="Cómo instalar Magnitude para correr modelos grandes en tu laptop y conectarlo a Claude Code, Codex o Cline.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/local/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste LOCAL</span></header>
+<h1>Guía LOCAL · corre modelos grandes en tu laptop con Magnitude</h1>
+<article><p><strong>Cómo se armó:</strong> con la documentación oficial enlazada al final, leída en diciembre de 2026. No lo hemos instalado. Las pantallas del video son recreadas y sus velocidades son las de la captura oficial, hecha en una MacBook Pro M4 Max de 64 GB: en tu máquina van a ser otras.</p>
+<h2 id="que-es">Qué es</h2>
+<p>Magnitude es un motor de inferencia de código abierto (Apache 2.0). Reparte el modelo entre tu tarjeta de video (VRAM), tu memoria (RAM) y tu disco NVMe (SSD). Funciona en Apple Silicon, NVIDIA, AMD, Intel o solo con CPU, en macOS, Linux y Windows.</p>
+<h2 id="por-que-cabe-un-modelo-mas-grande-que-tu-memoria">Por qué cabe un modelo más grande que tu memoria</h2>
+<p>Los modelos abiertos más nuevos son «MoE»: están partidos en cientos de expertos y en cada palabra solo se activa ~5 %. Magnitude deja en la VRAM lo que más se usa, en la RAM lo siguiente y en el SSD el resto, y adelanta del disco lo que viene. Leer del SSD no lo desgasta (solo lectura).</p>
+<h2 id="instalar">Instalar</h2>
+<ul>
+<li>macOS / Linux: <code>curl -fsSL https://magnitude.dev/install.sh | sh</code></li>
+<li>Windows (PowerShell): <code>irm https://magnitude.dev/install.ps1 | iex</code></li>
+<li>O la app de escritorio: <a href="https://magnitude.dev" target="_blank" rel="noopener">magnitude.dev</a></li>
+</ul>
+<p>Esos comandos bajan y corren un programa. Cópialos solo de su página oficial.</p>
+<p>Antes de bajar un modelo, Magnitude revisa tu máquina y te recomienda los que le quedan.</p>
+<h2 id="conectarlo-a-tu-agente">Conectarlo a tu agente</h2>
+<p>Un clic lo conecta a Claude Code, Codex, Cline, OpenCode y otros. Lo demás entra por su API compatible con OpenAI. Tus prompts y archivos se quedan en tu máquina; sin tokens que pagar una vez bajado el modelo.</p>
+<h2 id="letra-chica">Letra chica</h2>
+<ul>
+<li>La VRAM debe alcanzar al menos para los expertos activos del modelo. Con más VRAM y RAM, más rápido.</li>
+<li>Un SSD lento (o lleno) baja la velocidad de lo que se lee del disco.</li>
+<li>Va en la versión 0.3: cambia rápido.</li>
+</ul>
+<p>Fuentes: <a href="https://magnitude.dev" target="_blank" rel="noopener">magnitude.dev</a> · <a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">código en GitHub</a></p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>

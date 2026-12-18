@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía RENDER · De tu vista de SketchUp a render fotorrealista, gratis en Kaggle · Lumière Autómata</title>
+<meta name="description" content="El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales y la letra chica.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía RENDER · De tu vista de SketchUp a render fotorrealista, gratis en Kaggle"><meta property="og:description" content="El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales y la letra chica.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/render/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste RENDER</span></header>
+<h1>Guía RENDER · De tu vista de SketchUp a render fotorrealista, gratis en Kaggle</h1>
+<article><p>Es la segunda parte de la <a href="../gpu/" target="_blank" rel="noopener">guía GPU</a>.</p>
+<p><strong>Cómo se armó:</strong> con la documentación oficial enlazada al final, leída en diciembre de 2026. No corrimos este cuaderno en una cuenta nuestra. Las pantallas y el render del video son recreados. Pruébalo con una vista que puedas compartir antes de prometerle algo a un cliente.</p>
+<h2 id="1-prepara-kaggle-una-vez">1. Prepara Kaggle (una vez)</h2>
+<ol>
+<li>Crea tu cuenta en kaggle.com (gratis, sin tarjeta) y verifica tu teléfono en <strong>Settings → Phone verification</strong>.</li>
+<li><strong>Code → New Notebook</strong>. En <strong>Session options</strong>: Accelerator <strong>GPU T4 x2</strong> e <strong>Internet</strong> activado.</li>
+</ol>
+<h2 id="2-prepara-tu-vista">2. Prepara tu vista</h2>
+<ul>
+<li>En SketchUp (o Revit, Archicad, Lumion) exporta la vista como PNG. Sirven los colores planos y las aristas negras.</li>
+<li>En el cuaderno: panel derecho → <strong>Upload</strong> → <strong>New dataset</strong> → sube el PNG. Si el dataset se llama <code>mi-vista</code> y el
+archivo <code>vista.png</code>, la ruta es <code>/kaggle/input/mi-vista/vista.png</code>.</li>
+<li>Opcional: sube también una foto o un render con el estilo que quieres copiar. Esa es tu <strong>imagen de referencia</strong>.</li>
+</ul>
+<h2 id="3-pega-esto-en-una-celda">3. Pega esto en una celda</h2>
+<p>Cambia <code>VISTA</code>, <code>REFERENCIA</code> (o déjala en <code>None</code>) y los materiales del <code>PROMPT</code>. Después córrela.</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code># Cuaderno RENDER · tu vista de SketchUp a render fotorrealista en las GPU gratis de Kaggle
+# Lumière Autómata (@lumiereautomata) · modelo Qwen-Image-Edit-2511 (Apache 2.0) + LoRA Lightning de 4 pasos.
+#
+# Antes de correrlo:
+#   1. kaggle.com → Settings → Phone verification (sin eso no hay GPU ni internet).
+#   2. Code → New Notebook → Session options: Accelerator «GPU T4 x2» e Internet activado.
+#   3. Sube tu vista de SketchUp: panel derecho → Upload → New dataset (por ejemplo «mi-vista»).
+#   4. Pega todo este archivo en una celda, cambia VISTA y PROMPT, y córrela.
+#
+# La primera vez tarda en descargar ~19 GB de modelos. Los siguientes renders salen con el servidor ya cargado.
+
+VISTA = &quot;/kaggle/input/mi-vista/vista.png&quot;     # tu vista base de SketchUp (colores planos sirven)
+REFERENCIA = None                               # opcional: una foto o render cuyo estilo quieras copiar
+PROMPT = (&quot;Convierte esta vista de SketchUp en una fotografía arquitectónica realista de la misma casa. &quot;
+          &quot;Respeta exactamente los volúmenes, los muros, las ventanas y la cámara; no agregues ni quites vanos. &quot;
+          &quot;Materiales: aplanado de cal blanco cálido con textura de llana, cancelería de aluminio negro mate, &quot;
+          &quot;vidrio claro, puerta de madera de nogal, piso de encino. Jardín con pasto, agaves y grava. &quot;
+          &quot;Luz de tarde suave, sombras reales. Las líneas negras del modelo son aristas, no juntas.&quot;)
+NEGATIVO = (&quot;caricatura, render de videojuego, colores planos o saturados, aristas negras del modelo, &quot;
+            &quot;juntas entre losas y muros, verticales inclinadas, objetos flotando, ventanas nuevas, texto, marcas de agua&quot;)
+SEMILLA = 1234
+MEGAPIXELES = 0.6      # 0.6 ≈ 1024×576; súbelo a 1.0 si la memoria alcanza
+UNET = &quot;qwen-image-edit-2511-Q4_K_M.gguf&quot;   # si sale «out of memory»: &quot;qwen-image-edit-2511-Q3_K_M.gguf&quot;
+
+import json, os, shutil, subprocess, sys, time, urllib.request, uuid
+from pathlib import Path
+
+BASE, SALIDA = Path(&quot;/tmp/comfy&quot;), Path(&quot;/kaggle/working&quot;)
+COMFY = BASE / &quot;ComfyUI&quot;
+URL = &quot;http://127.0.0.1:8188&quot;
+MODELOS = [  # (repo de Hugging Face, archivo, carpeta de ComfyUI, nombre final). Todos Apache 2.0.
+    (&quot;unsloth/Qwen-Image-Edit-2511-GGUF&quot;, UNET, &quot;unet&quot;, None),
+    (&quot;unsloth/Qwen2.5-VL-7B-Instruct-GGUF&quot;, &quot;Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf&quot;, &quot;text_encoders&quot;, None),
+    (&quot;unsloth/Qwen2.5-VL-7B-Instruct-GGUF&quot;, &quot;mmproj-BF16.gguf&quot;, &quot;text_encoders&quot;, &quot;Qwen2.5-VL-7B-Instruct-mmproj-BF16.gguf&quot;),
+    (&quot;Comfy-Org/Qwen-Image_ComfyUI&quot;, &quot;split_files/vae/qwen_image_vae.safetensors&quot;, &quot;vae&quot;, None),
+    (&quot;lightx2v/Qwen-Image-Edit-2511-Lightning&quot;, &quot;Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors&quot;, &quot;loras&quot;, None),
+]
+
+def sh(cmd):
+    print(&quot;$&quot;, cmd, flush=True)
+    subprocess.run(cmd, shell=True, check=True)
+
+def preparar():
+    BASE.mkdir(parents=True, exist_ok=True)
+    if not COMFY.exists():
+        sh(f&quot;git clone --depth 1 https://github.com/comfyanonymous/ComfyUI {COMFY}&quot;)
+        sh(f&quot;git clone --depth 1 https://github.com/city96/ComfyUI-GGUF {COMFY}/custom_nodes/ComfyUI-GGUF&quot;)
+        reqs = [l for l in (COMFY / &quot;requirements.txt&quot;).read_text().splitlines()
+                if l.strip() and not l.lower().startswith((&quot;torch&quot;, &quot;torchvision&quot;, &quot;torchaudio&quot;))]
+        (BASE / &quot;req.txt&quot;).write_text(&quot;\n&quot;.join(reqs))
+        sh(f&quot;{sys.executable} -m pip install -q -r {BASE}/req.txt -r {COMFY}/custom_nodes/ComfyUI-GGUF/requirements.txt huggingface_hub&quot;)
+    from huggingface_hub import hf_hub_download
+    for repo, archivo, carpeta, nombre in MODELOS:
+        destino = COMFY / &quot;models&quot; / carpeta / (nombre or Path(archivo).name)
+        if not destino.exists():
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            os.symlink(hf_hub_download(repo, archivo, cache_dir=str(BASE / &quot;hf&quot;)), destino)
+    try:
+        urllib.request.urlopen(URL + &quot;/system_stats&quot;, timeout=3)
+    except Exception:
+        log = open(SALIDA / &quot;comfy.log&quot;, &quot;w&quot;)
+        subprocess.Popen([sys.executable, &quot;main.py&quot;, &quot;--listen&quot;, &quot;127.0.0.1&quot;, &quot;--port&quot;, &quot;8188&quot;], cwd=COMFY,
+                         env=dict(os.environ, CUDA_VISIBLE_DEVICES=&quot;0&quot;), stdout=log, stderr=subprocess.STDOUT)
+        for _ in range(180):
+            try:
+                urllib.request.urlopen(URL + &quot;/system_stats&quot;, timeout=3)
+                break
+            except Exception:
+                time.sleep(2)
+        else:
+            raise SystemExit(&quot;ComfyUI no arrancó: revisa /kaggle/working/comfy.log&quot;)
+
+def subir(ruta):
+    &quot;&quot;&quot;Copia la imagen a la carpeta input de ComfyUI y devuelve su nombre.&quot;&quot;&quot;
+    nombre = f&quot;{uuid.uuid4().hex[:8]}_{Path(ruta).name}&quot;
+    shutil.copy(ruta, COMFY / &quot;input&quot; / nombre)
+    return nombre
+
+def flujo(imagen, referencia=None):
+    w = {
+        &quot;1&quot;: {&quot;class_type&quot;: &quot;UnetLoaderGGUF&quot;, &quot;inputs&quot;: {&quot;unet_name&quot;: UNET}},
+        &quot;2&quot;: {&quot;class_type&quot;: &quot;CLIPLoaderGGUF&quot;, &quot;inputs&quot;: {&quot;clip_name&quot;: &quot;Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf&quot;, &quot;type&quot;: &quot;qwen_image&quot;}},
+        &quot;3&quot;: {&quot;class_type&quot;: &quot;VAELoader&quot;, &quot;inputs&quot;: {&quot;vae_name&quot;: &quot;qwen_image_vae.safetensors&quot;}},
+        &quot;4&quot;: {&quot;class_type&quot;: &quot;LoraLoaderModelOnly&quot;, &quot;inputs&quot;: {&quot;model&quot;: [&quot;1&quot;, 0], &quot;strength_model&quot;: 1.0,
+              &quot;lora_name&quot;: &quot;Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors&quot;}},
+        &quot;5&quot;: {&quot;class_type&quot;: &quot;ModelSamplingAuraFlow&quot;, &quot;inputs&quot;: {&quot;model&quot;: [&quot;4&quot;, 0], &quot;shift&quot;: 3.1}},
+        &quot;6&quot;: {&quot;class_type&quot;: &quot;CFGNorm&quot;, &quot;inputs&quot;: {&quot;model&quot;: [&quot;5&quot;, 0], &quot;strength&quot;: 1.0}},
+        &quot;7&quot;: {&quot;class_type&quot;: &quot;LoadImage&quot;, &quot;inputs&quot;: {&quot;image&quot;: imagen}},
+        &quot;8&quot;: {&quot;class_type&quot;: &quot;ImageScaleToTotalPixels&quot;, &quot;inputs&quot;: {&quot;image&quot;: [&quot;7&quot;, 0], &quot;upscale_method&quot;: &quot;lanczos&quot;,
+              &quot;megapixels&quot;: MEGAPIXELES, &quot;resolution_steps&quot;: 16}},
+        &quot;9&quot;: {&quot;class_type&quot;: &quot;TextEncodeQwenImageEditPlus&quot;, &quot;inputs&quot;: {&quot;clip&quot;: [&quot;2&quot;, 0], &quot;prompt&quot;: PROMPT, &quot;vae&quot;: [&quot;3&quot;, 0], &quot;image1&quot;: [&quot;8&quot;, 0]}},
+        &quot;10&quot;: {&quot;class_type&quot;: &quot;TextEncodeQwenImageEditPlus&quot;, &quot;inputs&quot;: {&quot;clip&quot;: [&quot;2&quot;, 0], &quot;prompt&quot;: NEGATIVO, &quot;vae&quot;: [&quot;3&quot;, 0], &quot;image1&quot;: [&quot;8&quot;, 0]}},
+        &quot;11&quot;: {&quot;class_type&quot;: &quot;FluxKontextMultiReferenceLatentMethod&quot;, &quot;inputs&quot;: {&quot;conditioning&quot;: [&quot;9&quot;, 0], &quot;reference_latents_method&quot;: &quot;index_timestep_zero&quot;}},
+        &quot;12&quot;: {&quot;class_type&quot;: &quot;FluxKontextMultiReferenceLatentMethod&quot;, &quot;inputs&quot;: {&quot;conditioning&quot;: [&quot;10&quot;, 0], &quot;reference_latents_method&quot;: &quot;index_timestep_zero&quot;}},
+        &quot;13&quot;: {&quot;class_type&quot;: &quot;VAEEncode&quot;, &quot;inputs&quot;: {&quot;pixels&quot;: [&quot;8&quot;, 0], &quot;vae&quot;: [&quot;3&quot;, 0]}},
+        &quot;14&quot;: {&quot;class_type&quot;: &quot;KSampler&quot;, &quot;inputs&quot;: {&quot;model&quot;: [&quot;6&quot;, 0], &quot;seed&quot;: SEMILLA, &quot;steps&quot;: 4, &quot;cfg&quot;: 1.0,
+               &quot;sampler_name&quot;: &quot;euler&quot;, &quot;scheduler&quot;: &quot;simple&quot;, &quot;positive&quot;: [&quot;11&quot;, 0], &quot;negative&quot;: [&quot;12&quot;, 0],
+               &quot;latent_image&quot;: [&quot;13&quot;, 0], &quot;denoise&quot;: 1.0}},
+        &quot;15&quot;: {&quot;class_type&quot;: &quot;VAEDecode&quot;, &quot;inputs&quot;: {&quot;samples&quot;: [&quot;14&quot;, 0], &quot;vae&quot;: [&quot;3&quot;, 0]}},
+        &quot;16&quot;: {&quot;class_type&quot;: &quot;SaveImage&quot;, &quot;inputs&quot;: {&quot;images&quot;: [&quot;15&quot;, 0], &quot;filename_prefix&quot;: &quot;render&quot;}},
+    }
+    if referencia:  # segunda imagen: el estilo que quieres copiar
+        w[&quot;17&quot;] = {&quot;class_type&quot;: &quot;LoadImage&quot;, &quot;inputs&quot;: {&quot;image&quot;: referencia}}
+        w[&quot;18&quot;] = {&quot;class_type&quot;: &quot;ImageScaleToTotalPixels&quot;, &quot;inputs&quot;: {&quot;image&quot;: [&quot;17&quot;, 0], &quot;upscale_method&quot;: &quot;lanczos&quot;,
+                   &quot;megapixels&quot;: MEGAPIXELES, &quot;resolution_steps&quot;: 16}}
+        w[&quot;9&quot;][&quot;inputs&quot;][&quot;image2&quot;] = [&quot;18&quot;, 0]
+        w[&quot;10&quot;][&quot;inputs&quot;][&quot;image2&quot;] = [&quot;18&quot;, 0]
+    return w
+
+def render():
+    preparar()
+    w = flujo(subir(VISTA), subir(REFERENCIA) if REFERENCIA else None)
+    t0 = time.time()
+    pid = json.load(urllib.request.urlopen(urllib.request.Request(
+        URL + &quot;/prompt&quot;, data=json.dumps({&quot;prompt&quot;: w}).encode(), headers={&quot;Content-Type&quot;: &quot;application/json&quot;})))[&quot;prompt_id&quot;]
+    while True:
+        h = json.load(urllib.request.urlopen(f&quot;{URL}/history/{pid}&quot;))
+        if pid in h:
+            break
+        time.sleep(2)
+    if h[pid].get(&quot;status&quot;, {}).get(&quot;status_str&quot;) == &quot;error&quot;:
+        raise SystemExit(json.dumps(h[pid][&quot;status&quot;], indent=1)[:3000])
+    for img in h[pid][&quot;outputs&quot;][&quot;16&quot;][&quot;images&quot;]:
+        origen = COMFY / &quot;output&quot; / img.get(&quot;subfolder&quot;, &quot;&quot;) / img[&quot;filename&quot;]
+        shutil.copy(origen, SALIDA / img[&quot;filename&quot;])
+        print(f&quot;Listo en {time.time() - t0:.0f} s → /kaggle/working/{img['filename']} (descárgalo en Output)&quot;)
+
+render()</code></pre></div>
+<p>El render queda en <strong>Output</strong> (<code>/kaggle/working/render_00001_.png</code>). Para otro render cambia el <code>PROMPT</code> o la <code>SEMILLA</code>
+y vuelve a correr la celda: los modelos ya están descargados.</p>
+<h2 id="4-como-escribir-el-prompt-de-materiales">4. Cómo escribir el prompt de materiales</h2>
+<ul>
+<li>Empieza por lo que <strong>no</strong> debe cambiar: «Respeta exactamente los volúmenes, los muros, las ventanas y la cámara».</li>
+<li>Nombra cada material con su acabado: «aplanado de cal con textura de llana», «cancelería de aluminio negro mate».</li>
+<li>Di la luz: «luz de tarde suave», «día nublado», «noche con luz cálida interior».</li>
+<li>Si tu modelo trae líneas negras: «las líneas negras del modelo son aristas, no juntas».</li>
+</ul>
+<h2 id="5-la-letra-chica">5. La letra chica</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Límite</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>No llega a GPT Image</td>
+<td>En el ranking de edición de Artificial Analysis, el mejor modelo abierto queda unos 80 puntos debajo.</td>
+</tr>
+<tr>
+<td>Pesa casi 13 GB</td>
+<td>Entra justo en la T4 de 16 GB. Si da «out of memory», usa <code>qwen-image-edit-2511-Q3_K_M.gguf</code> o baja <code>MEGAPIXELES</code>.</td>
+</tr>
+<tr>
+<td>~30 h de GPU a la semana</td>
+<td>Cupo de Kaggle; no es una cifra oficial.</td>
+</tr>
+<tr>
+<td>Primera vez lenta</td>
+<td>Descarga unos 19 GB de modelos; luego cada render es de 4 pasos.</td>
+</tr>
+<tr>
+<td>Revisa antes de entregar</td>
+<td>Puede inventar detalles: compáralo con tu vista antes de mandarlo al cliente.</td>
+</tr>
+<tr>
+<td>Licencia Apache 2.0</td>
+<td>Modelo, LoRA y codificador: puedes cobrar los renders. No uses Qwen-Image-2.1, que es solo para uso no comercial.</td>
+</tr>
+</tbody></table></div>
+<p>Fuentes: <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Qwen-Image-Edit-2511</a> · <a href="https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF" target="_blank" rel="noopener">GGUF de unsloth</a> · <a href="https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning" target="_blank" rel="noopener">LoRA Lightning</a> · <a href="https://github.com/city96/ComfyUI-GGUF" target="_blank" rel="noopener">ComfyUI-GGUF</a> · <a href="https://artificialanalysis.ai/image/leaderboard/editing/open-weights" target="_blank" rel="noopener">Ranking de edición, modelos abiertos</a></p>
+<p>Hecho por @lumiereautomata.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>
