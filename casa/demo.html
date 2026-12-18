@@ -40,6 +40,7 @@ button:focus-visible{outline:2px solid var(--lila2);outline-offset:2px}
 #ayuda.fuera{opacity:0;pointer-events:none}
 #contacto{position:fixed;z-index:6;right:16px;bottom:calc(20px + env(safe-area-inset-bottom));height:48px;padding:0 18px 0 14px;border-radius:14px;display:flex;align-items:center;gap:9px;background:#1f9d58;color:#fff;font-size:15px;font-weight:650;text-decoration:none;cursor:pointer}
 #contacto svg{width:24px;height:24px;fill:currentColor}#contacto:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:520px){#contacto{width:48px;padding:0;justify-content:center}#contacto span{display:none}}
 #aviso{position:fixed;z-index:7;left:16px;right:16px;top:calc(76px + env(safe-area-inset-top));max-width:420px;margin:0 auto;padding:14px 18px;font-size:15px;line-height:1.4;opacity:0;pointer-events:none;transition:opacity .3s}#aviso.ver{opacity:1}
 #portada{position:fixed;inset:0;z-index:5;display:flex;align-items:flex-end;pointer-events:none;background:linear-gradient(180deg,rgba(12,14,24,.0) 42%,rgba(12,14,24,.72) 68%,rgba(12,14,24,.94));transition:opacity .6s,visibility .6s}
 #portada .cont{width:100%;max-width:620px;padding:0 24px calc(96px + env(safe-area-inset-bottom));pointer-events:auto}
