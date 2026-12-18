@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skill LOOP · guion en cadena: que nadie se vaya en la línea dos · Lumière Autómata</title>
+<meta name="description" content="La skill de Claude que escribe y revisa tus guiones para que cada línea deje una pregunta abierta, con los pasos para instalarla.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Skill LOOP · guion en cadena: que nadie se vaya en la línea dos"><meta property="og:description" content="La skill de Claude que escribe y revisa tus guiones para que cada línea deje una pregunta abierta, con los pasos para instalarla.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/loop/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste LOOP</span></header>
+<h1>Skill LOOP · guion en cadena: que nadie se vaya en la línea dos</h1>
+<article><p><strong>La regla:</strong> cada línea contesta una pregunta y abre otra. Si una línea no deja pregunta, se borra. Esta skill hace que Claude escriba y revise tus guiones con esa regla.</p>
+<h2 id="1">1 · Instálala en Claude</h2>
+<ol>
+<li>Descarga el archivo: <a href="https://arqjorgeml1204.github.io/lumiere-guias/loop/guion-en-cadena.zip" target="_blank" rel="noopener">guion-en-cadena.zip</a>. No lo descomprimas.</li>
+<li>En Claude abre la configuración y busca la sección <strong>Skills</strong> (dentro de <strong>Capacidades</strong> o de <strong>Personalizar</strong>, según tu versión).</li>
+<li>Elige subir una skill y selecciona el <code>.zip</code>. Déjala activada.</li>
+</ol>
+<p>Si usas Claude Code, descomprime la carpeta en <code>~/.claude/skills/</code>.</p>
+<h2 id="2">2 · Úsala</h2>
+<p>Para escribir uno nuevo:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Escríbeme un guion de 30 segundos con guion en cadena. Tema: [tu tema]. Le hablo a: [tu público]. Al final quiero que: [comenten una palabra, guarden o me sigan].</code></pre></div>
+<p>Para revisar el tuyo:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Revisa este guion con guion en cadena. Marca primero las líneas que no dejan pregunta y reescribe solo esas:
+
+[pega tu guion]</code></pre></div>
+<h2 id="3">3 · Si no puedes instalar skills</h2>
+<p>Copia todo esto y pégalo al inicio de un chat. Sirve igual, solo que hay que pegarlo cada vez.</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code># Guion en cadena
+
+**La regla:** cada línea contesta una pregunta y abre otra. Si una línea no deja pregunta, se borra o se junta con la siguiente. La única que cierra es la última (el llamado a la acción).
+
+## Cuando escribas un guion
+1. Pregunta (o deduce) el tema, a quién va, cuánto dura y qué se pide al final (comentar una palabra, guardar, seguir).
+2. Escribe el **gancho** en una frase de 5 segundos o menos que pase las 4 S:
+   - **Sujeto:** dice de qué va en la primera frase.
+   - **Lo que está en juego:** qué gana o pierde quien mira (dinero, tiempo, un riesgo, un resultado).
+   - **Simple:** palabras que entiende un niño de primaria.
+   - **Súper claro:** frase corta, en voz activa.
+   - **Con tensión:** que vaya contra algo que se cree o que nombre lo que pierde quien mira. Por ejemplo: «Deja de pagar renders…», «No compres una compu de 20 mil dólares…», «Tu reel no pierde gente en el gancho…». Un gancho que solo informa («Con X puedes Y») se va al rehacer. **La tensión nunca le quita el sujeto:** el nombre de la herramienta o del tema va en esa misma frase («Deja de pagar video con IA: Kaggle te presta dos GPU»), no «No compres una tarjeta de video».
+3. Escribe el resto **línea por línea**. Debajo de cada línea, en gris o entre corchetes, la pregunta que deja: `[¿cómo?]`, `[¿y luego?]`, `[¿cuánto cuesta?]`, `[¿y si falla?]`. La línea siguiente la contesta con un dato concreto (número, nombre, ejemplo).
+4. Cada 2 o 3 líneas, un dato (cifra, marca, ejemplo que se vea).
+5. La última línea retoma una palabra del gancho y pide una sola cosa.
+6. **Pase anti-IA, en voz alta:** quita los dos puntos que explican en cada línea, los «Ojo:», «Eso sí:» y «La condición:», las tríadas de molde y los conteos «Uno… Dos…» que no sean el contenido. Lo que se oye como lista se reescribe como frase dicha.
+7. Entrega dos columnas: **voz** y **pregunta que deja**. Al final, la duración estimada (unas 3 palabras por segundo).
+
+## Cuando revises un guion
+Devuelve una tabla: línea · ¿contesta la anterior? (sí/no) · ¿qué pregunta deja? (o «ninguna») · qué cambiar. Marca primero las líneas que no dejan pregunta: ahí se va la gente. Después reescribe solo esas.
+
+## Lo que no se vale
+- Preguntas vacías («¿Y si te dijera…?», «Pero eso no es todo»). La pregunta tiene que salir del contenido.
+- Prometer en el gancho algo que el video no paga.
+- Inventar números para rellenar: si no hay dato real, usa un ejemplo concreto.
+- Prometer en el llamado algo que no existe («te mando los pasos»): si el material no está listo, se arma antes de publicar.
+
+## Ejemplo
+| Voz | Pregunta que deja |
+|---|---|
+| Kaggle te presta dos GPU gratis… casi. | ¿cómo?, ¿por qué «casi»? |
+| Verifica tu teléfono. | ¿y luego? |
+| Crea un cuaderno y elige T4 por dos. | ¿qué corro ahí? |
+| Pega diez líneas y corre un modelo de video. | ¿cuál es el «casi»? |
+| La letra chica: unas treinta horas a la semana. | ¿cómo lo consigo? |
+| Comenta GPU y te paso el cuaderno. | — |
+
+Hecha por Lumière Autómata (@lumiereautomata).</code></pre></div>
+<h2 id="que-esperar">Qué esperar</h2>
+<p>Quita las frases donde la gente suele irse. El tema, la imagen y la voz también cuentan, así que nadie te puede prometer que un video se haga viral. Lee el guion en voz alta antes de grabarlo.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>

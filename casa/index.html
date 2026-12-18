@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu plano en un recorrido 3D, con siete prompts de Claude · Lumière Autómata</title>
+<meta name="description" content="Los siete prompts para que Claude convierta tu plano en un recorrido 3D, con la casa del video para caminarla.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Tu plano en un recorrido 3D, con siete prompts de Claude"><meta property="og:description" content="Los siete prompts para que Claude convierta tu plano en un recorrido 3D, con la casa del video para caminarla.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/casa/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste CASA</span></header>
+<h1>Tu plano en un recorrido 3D, con siete prompts de Claude</h1>
+<article><p>Con estos prompts obtienes una sola página web: tu cliente la abre y camina la casa con el teclado o con el dedo. No necesitas Blender ni un programa de video.</p>
+<p><strong>Antes de empezar:</strong> una imagen clara del plano, con medidas legibles. Pega un prompt a la vez, abre lo que te entrega y corrige ahí mismo antes de pasar al siguiente. En nuestra prueba los siete funcionaron en orden, con 13 rondas de correcciones en total, sobre todo en la casa, los muebles y la portada. Dile lo que ves («la sala está oscura», «esa puerta tapa la ventana») y Claude lo arregla. Si el plano es de un cliente, pídele permiso antes de subirlo.</p>
+<h2 id="1">1 · Leer el plano</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Te adjunto la imagen de un plano arquitectónico. Todavía no escribas código.
+Léelo y dame una tabla con: cada cuarto, su ancho y largo en metros, sus m², sus puertas (a qué cuarto dan) y sus ventanas (en qué muro).
+Dime la medida total de la casa y comprueba que los cuartos sumen esa medida.
+Si algo no se lee o no cuadra, pregúntame. No inventes medidas.
+Si falta la altura de puertas y ventanas, propón una y márcala como supuesto. Dime también si las medidas son a eje de muro y hacia dónde está el norte.</code></pre></div>
+<p>Te va a devolver preguntas. Contéstalas; si no sabes alguna, escribe: «usa tus supuestos y sigue».</p>
+<h2 id="2">2 · Construir la casa en una sola página</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Con esa tabla, construye la casa en 3D con Three.js en UN solo archivo HTML que se abra en el navegador.
+Muros de 2.70 m de alto y 15 cm de espesor, con los huecos de puertas y ventanas en su lugar, piso, techo y jardín.
+Quiero caminarla a la altura de los ojos (1.60 m): con W A S D y el ratón en la computadora, y con botones en pantalla y arrastrando el dedo en el celular. Que no se atraviesen los muros.
+Agrega un botón «Vista de arriba» que quite el techo y muestre la casa completa.
+Que los interiores se vean claros de día, con sombras suaves y sin rendijas de luz en las esquinas. Cada muro en una sola pieza.
+Antes de entregar, revisa que abra sin errores.</code></pre></div>
+<h2 id="3">3 · Muebles en tres estilos</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Amuebla cada cuarto según su uso, con muebles hechos en el mismo código (nada de modelos descargados), a escala real, sin tapar puertas ni ventanas, sin que un mueble atraviese a otro y dejando al menos 60 cm para pasar. Que se reconozcan: cojines, patas, jaladeras; no cajas lisas.
+Agrega un botón para cambiar entre tres estilos: Moderno, Escandinavo y Lujo cálido. Cada estilo cambia los colores y materiales de muebles, piso y muros.
+Antes de entregar, revisa que abra sin errores.</code></pre></div>
+<h2 id="4">4 · La luz del día</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Agrega un control de hora, de 6:00 a 22:00. El sol cambia de posición y de color, entra por las ventanas y hace sombras. Al atardecer la luz se vuelve cálida y de noche se encienden las lámparas de cada cuarto.
+Los cuartos sin ventana llevan su luz encendida también de día.
+Usa la posición real del sol para la latitud de mi ciudad: [ciudad]. Dime qué fecha supusiste y hacia dónde pusiste el norte para que te corrija.
+Antes de entregar, revisa que abra sin errores.</code></pre></div>
+<h2 id="5">5 · Recorrido guiado</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Agrega un botón «Recorrido» que lleve la cámara sola por todos los cuartos, pasando por las puertas y sin cruzar muros.
+En cada cuarto se detiene unos segundos y muestra su nombre, sus m² y una frase corta de lo que más vale de ese espacio, basada solo en lo que sí tiene el plano.
+Que la cámara no pase a menos de 20 cm de muros, puertas abiertas o muebles, y que nunca se quede viendo una pared.
+Antes de entregar, revisa que abra sin errores.</code></pre></div>
+<h2 id="6">6 · Portada con tus datos</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Agrega una portada antes de entrar, con: nombre del proyecto, m² totales (la suma de los cuartos), y los botones «Entrar» y «Recorrido guiado».
+Agrega un botón de contacto siempre visible.
+DATOS:
+- Proyecto: [nombre]
+- Mi nombre o despacho: [nombre]
+- Mi WhatsApp: [número con lada]
+Si me falta un dato, déjalo marcado entre corchetes y dímelo.
+Antes de entregar, revisa que abra sin errores.</code></pre></div>
+<h2 id="7">7 · El mensaje para ofrecerlo</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Escríbeme el mensaje de WhatsApp para ofrecer este recorrido a una constructora o inmobiliaria.
+Máximo 90 palabras, en español de México, de tú, sin palabras infladas. Que empiece por su problema: sus clientes no entienden los planos. Que ofrezca hacerles uno de muestra con un plano suyo y termine con una sola pregunta.
+DATOS:
+- A quién le escribo: [nombre y empresa]
+- Qué vende: [casas, departamentos, locales]
+- Enlace de mi recorrido: [enlace]
+- La muestra es: [gratis o con costo]
+No prometas ventas ni inventes resultados.</code></pre></div>
+<h2 id="la-casa-del-video">La casa del video</h2>
+<p>Es el resultado de estos prompts y la puedes caminar: <a href="https://arqjorgeml1204.github.io/lumiere-guias/casa/demo.html" target="_blank" rel="noopener">https://arqjorgeml1204.github.io/lumiere-guias/casa/demo.html</a>
+El plano es de ejemplo. Necesita una computadora o un celular con buena gráfica.</p>
+<h2 id="como-compartirlo">Cómo compartirlo</h2>
+<p>El resultado es un archivo <code>.html</code>. Si lo hiciste en claude.ai, usa el botón de publicar del artefacto y comparte ese enlace. Si lo tienes como archivo, súbelo a cualquier hospedaje de páginas (por ejemplo, GitHub Pages).
+Antes de mandarlo a un cliente, ábrelo en tu celular y en el suyo: un equipo con poca memoria puede tardar o cerrarse.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>
