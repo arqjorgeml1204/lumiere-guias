@@ -226,5 +226,45 @@
   "palabra": "AVANCE",
   "reel": "P067",
   "descripcion": "Los 3 prompts para que Claude Code te arme el agente que recibe las fotos por WhatsApp, pregunta la partida, anota el % y mueve tu programa de obra (residencial, comercial o industrial), con evidencia y aviso a la oficina."
+ },
+ {
+  "slug": "loop",
+  "palabra": "LOOP",
+  "reel": "P071",
+  "portada": "portadas/P071_portada.png",
+  "ogY": 980,
+  "descripcion": "La skill de Claude que escribe y revisa tus guiones para que cada línea deje una pregunta abierta, con los pasos para instalarla."
+ },
+ {
+  "slug": "pasos",
+  "palabra": "PASOS",
+  "reel": "P072",
+  "portada": "portadas/P072_portada.png",
+  "ogY": 980,
+  "descripcion": "Los 8 prompts para armar una escena en Blender con Claude, en orden, y el script completo de la calle del reel."
+ },
+ {
+  "slug": "sitios",
+  "palabra": "SITIOS",
+  "reel": "P074",
+  "portada": "portadas/P074_portada.png",
+  "ogY": 980,
+  "descripcion": "Tres sitios con tokens de IA gratis cada día, con sus límites revisados y la letra chica de cada uno."
+ },
+ {
+  "slug": "siglas",
+  "palabra": "SIGLAS",
+  "reel": "P076",
+  "portada": "portadas/P076_portada.png",
+  "ogY": 980,
+  "descripcion": "CRM, ERP o agente de IA: una tabla para saber cuál conectar primero y un prompt para que Claude te lo diga."
+ },
+ {
+  "slug": "casa",
+  "palabra": "CASA",
+  "reel": "P069",
+  "portada": "portadas/P069_portada.png",
+  "ogY": 980,
+  "descripcion": "Los siete prompts para que Claude convierta tu plano en un recorrido 3D, con la casa del video para caminarla."
  }
 ]
