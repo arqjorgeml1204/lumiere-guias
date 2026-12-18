@@ -2,6 +2,8 @@
 
 Así se hizo la calle del reel: Claude Code escribió el código en Python y Blender lo corrió en una laptop. Sin fotos ni texturas bajadas.
 
+Lo que corrimos completo es el script, que está al final. Los 8 prompts piden lo mismo, paso por paso; tu resultado va a variar, así que revisa cada render antes de seguir.
+
 ## Antes de empezar
 - Instala [Blender](https://www.blender.org/download/), que es gratis. Usamos la versión 4.5.
 - Ten Claude Code. Si usas Claude en el chat, copia el script que te dé y córrelo tú.
