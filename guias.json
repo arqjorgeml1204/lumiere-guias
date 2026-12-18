@@ -266,5 +266,37 @@
   "portada": "portadas/P069_portada.png",
   "ogY": 980,
   "descripcion": "Los siete prompts para que Claude convierta tu plano en un recorrido 3D, con la casa del video para caminarla."
+ },
+ {
+  "slug": "gpu",
+  "palabra": "GPU",
+  "reel": "P065",
+  "portada": "portadas/P065_portada.png",
+  "ogY": 980,
+  "descripcion": "El cuaderno para hacer video con IA en las GPU gratis de Kaggle, listo para pegar, con sus límites."
+ },
+ {
+  "slug": "render",
+  "palabra": "RENDER",
+  "reel": "P066",
+  "portada": "portadas/P066_portada.png",
+  "ogY": 980,
+  "descripcion": "El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales y la letra chica."
+ },
+ {
+  "slug": "local",
+  "palabra": "LOCAL",
+  "reel": "P070",
+  "portada": "portadas/P070_portada.png",
+  "ogY": 980,
+  "descripcion": "Cómo instalar Magnitude para correr modelos grandes en tu laptop y conectarlo a Claude Code, Codex o Cline."
+ },
+ {
+  "slug": "funciones",
+  "palabra": "FUNCIONES",
+  "reel": "P073",
+  "portada": "portadas/P073_portada.png",
+  "ogY": 980,
+  "descripcion": "Cómo prender Claude Duet, los artefactos como app, Proyectos y Explore, con el plan que pide cada una."
  }
 ]

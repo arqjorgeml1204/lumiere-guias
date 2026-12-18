@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía GPU · Genera video con IA en las GPU gratis de Kaggle · Lumière Autómata</title>
+<meta name="description" content="El cuaderno para hacer video con IA en las GPU gratis de Kaggle, listo para pegar, con sus límites.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía GPU · Genera video con IA en las GPU gratis de Kaggle"><meta property="og:description" content="El cuaderno para hacer video con IA en las GPU gratis de Kaggle, listo para pegar, con sus límites.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/gpu/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste GPU</span></header>
+<h1>Guía GPU · Genera video con IA en las GPU gratis de Kaggle</h1>
+<article><p><strong>Cómo se armó:</strong> con la documentación oficial enlazada al final, leída en diciembre de 2026. No corrimos este cuaderno en una cuenta nuestra y las pantallas del video son recreadas. Si un paso te falla, mándanos el error por mensaje.</p>
+<h2 id="1-prepara-tu-cuenta-5-minutos">1. Prepara tu cuenta (5 minutos)</h2>
+<ol>
+<li>Crea tu cuenta en kaggle.com (es gratis, sin tarjeta).</li>
+<li>Entra a tu perfil → <strong>Settings</strong> → <strong>Phone verification</strong> y escribe el código que te llega por SMS. Sin este paso no aparecen ni la GPU ni el internet.</li>
+<li>Ve a <strong>Code</strong> → <strong>New Notebook</strong>.</li>
+<li>En el panel de la derecha, <strong>Session options</strong>:<ul>
+<li><strong>Accelerator:</strong> GPU T4 x2</li>
+<li><strong>Internet:</strong> activado</li>
+</ul>
+</li>
+</ol>
+<h2 id="2-pega-esto-en-una-celda-y-correla">2. Pega esto en una celda y córrela</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>!pip install -q -U diffusers transformers accelerate ftfy imageio-ffmpeg
+import torch
+from diffusers import AutoencoderKLWan, WanPipeline
+from diffusers.utils import export_to_video
+modelo = &quot;Wan-AI/Wan2.1-T2V-1.3B-Diffusers&quot;
+vae = AutoencoderKLWan.from_pretrained(modelo, subfolder=&quot;vae&quot;, torch_dtype=torch.float32)
+pipe = WanPipeline.from_pretrained(modelo, vae=vae, torch_dtype=torch.float16)
+pipe.enable_model_cpu_offload()
+video = pipe(&quot;Un gato astronauta flotando en una estación espacial, luz cinematográfica&quot;, height=480, width=832, num_frames=81, guidance_scale=5.0, num_inference_steps=30).frames[0]
+export_to_video(video, &quot;/kaggle/working/video.mp4&quot;, fps=16)</code></pre></div>
+<ul>
+<li>Cambia «Un gato astronauta…» por tu idea.</li>
+<li><code>num_frames=81</code> da unos 5 segundos. Para una prueba rápida usa <code>33</code> (unos 2 s).</li>
+<li>El video queda en <strong>Output</strong> (<code>/kaggle/working/video.mp4</code>) y de ahí lo descargas.</li>
+<li>Si sale negro, cambia <code>torch.float16</code> por <code>torch.float32</code>: tarda más, pero no falla.</li>
+</ul>
+<h2 id="3-o-que-claude-lo-haga-por-ti">3. O que Claude lo haga por ti</h2>
+<p>Con la extensión <strong>Claude in Chrome</strong> (planes de pago de Claude), abre kaggle.com con tu sesión iniciada y pega:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Abre kaggle.com/code y crea un cuaderno nuevo. En Session options elige Accelerator &quot;GPU T4 x2&quot; y activa Internet. Pega en una celda el código que te doy abajo, córrelo y avísame cuando el video esté en Output. Si aparece un error, léelo y corrígelo sin cambiar el modelo.
+
+[pega aquí el código del paso 2]</code></pre></div>
+<p>La verificación del teléfono la haces tú: Claude no puede recibir tu SMS.</p>
+<h2 id="4-la-letra-chica">4. La letra chica</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Límite</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>~30 h de GPU a la semana</td>
+<td>Kaggle no publica la cifra y puede cambiarla. Tu cupo aparece en el panel del cuaderno.</td>
+</tr>
+<tr>
+<td>Sesiones de hasta 12 h</td>
+<td>Si cierras la pestaña mucho tiempo, la sesión se apaga. Guarda tu video antes.</td>
+</tr>
+<tr>
+<td>Se usa 1 de las 2 T4</td>
+<td>El código usa una tarjeta; la segunda solo sirve si el código reparte el trabajo.</td>
+</tr>
+<tr>
+<td>480p y clips de 5 s</td>
+<td>Es un modelo chico (1,3 mil millones de parámetros). Sirve para practicar, no para un comercial.</td>
+</tr>
+<tr>
+<td>Espera larga</td>
+<td>En una RTX 4090 un clip tarda unos 4 minutos; en la T4, bastante más.</td>
+</tr>
+<tr>
+<td>Licencia Apache 2.0</td>
+<td>Puedes usar los videos en lo que vendas.</td>
+</tr>
+</tbody></table></div>
+<p>Fuentes: <a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B" target="_blank" rel="noopener">Wan2.1-T2V-1.3B en Hugging Face</a> · <a href="https://huggingface.co/docs/diffusers/api/pipelines/wan" target="_blank" rel="noopener">diffusers: Wan</a> · <a href="https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome" target="_blank" rel="noopener">Claude in Chrome</a></p>
+<p>Hecho por @lumiereautomata.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>
