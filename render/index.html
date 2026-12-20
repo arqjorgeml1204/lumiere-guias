@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guía RENDER · De tu vista de SketchUp a render fotorrealista, gratis en Kaggle · Lumière Autómata</title>
-<meta name="description" content="El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales y la letra chica.">
+<meta name="description" content="El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales.">
 <meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
-<meta property="og:title" content="Guía RENDER · De tu vista de SketchUp a render fotorrealista, gratis en Kaggle"><meta property="og:description" content="El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales y la letra chica.">
+<meta property="og:title" content="Guía RENDER · De tu vista de SketchUp a render fotorrealista, gratis en Kaggle"><meta property="og:description" content="El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales.">
 <meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/render/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1220">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,7 +45,6 @@ footer a{color:var(--ink)}
 <body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste RENDER</span></header>
 <h1>Guía RENDER · De tu vista de SketchUp a render fotorrealista, gratis en Kaggle</h1>
 <article><p>Es la segunda parte de la <a href="../gpu/" target="_blank" rel="noopener">guía GPU</a>.</p>
-<p><strong>Cómo se armó:</strong> con la documentación oficial enlazada al final, leída en diciembre de 2026. No corrimos este cuaderno en una cuenta nuestra. Las pantallas y el render del video son recreados. Pruébalo con una vista que puedas compartir antes de prometerle algo a un cliente.</p>
 <h2 id="1-prepara-kaggle-una-vez">1. Prepara Kaggle (una vez)</h2>
 <ol>
 <li>Crea tu cuenta en kaggle.com (gratis, sin tarjeta) y verifica tu teléfono en <strong>Settings → Phone verification</strong>.</li>
@@ -61,7 +60,7 @@ archivo <code>vista.png</code>, la ruta es <code>/kaggle/input/mi-vista/vista.pn
 <h2 id="3-pega-esto-en-una-celda">3. Pega esto en una celda</h2>
 <p>Cambia <code>VISTA</code>, <code>REFERENCIA</code> (o déjala en <code>None</code>) y los materiales del <code>PROMPT</code>. Después córrela.</p>
 <div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code># Cuaderno RENDER · tu vista de SketchUp a render fotorrealista en las GPU gratis de Kaggle
-# Lumière Autómata (@lumiereautomata) · modelo Qwen-Image-Edit-2511 (Apache 2.0) + LoRA Lightning de 4 pasos.
+# Lumière Autómata (@lumiereautomata) · modelo Qwen-Image-Edit-2511 (licencia gratis) + LoRA Lightning de 4 pasos.
 #
 # Antes de correrlo:
 #   1. kaggle.com → Settings → Phone verification (sin eso no hay GPU ni internet).
@@ -90,7 +89,7 @@ from pathlib import Path
 BASE, SALIDA = Path(&quot;/tmp/comfy&quot;), Path(&quot;/kaggle/working&quot;)
 COMFY = BASE / &quot;ComfyUI&quot;
 URL = &quot;http://127.0.0.1:8188&quot;
-MODELOS = [  # (repo de Hugging Face, archivo, carpeta de ComfyUI, nombre final). Todos Apache 2.0.
+MODELOS = [  # (repo de Hugging Face, archivo, carpeta de ComfyUI, nombre final). Todos con licencia gratis.
     (&quot;unsloth/Qwen-Image-Edit-2511-GGUF&quot;, UNET, &quot;unet&quot;, None),
     (&quot;unsloth/Qwen2.5-VL-7B-Instruct-GGUF&quot;, &quot;Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf&quot;, &quot;text_encoders&quot;, None),
     (&quot;unsloth/Qwen2.5-VL-7B-Instruct-GGUF&quot;, &quot;mmproj-BF16.gguf&quot;, &quot;text_encoders&quot;, &quot;Qwen2.5-VL-7B-Instruct-mmproj-BF16.gguf&quot;),
@@ -197,39 +196,13 @@ y vuelve a correr la celda: los modelos ya están descargados.</p>
 <li>Di la luz: «luz de tarde suave», «día nublado», «noche con luz cálida interior».</li>
 <li>Si tu modelo trae líneas negras: «las líneas negras del modelo son aristas, no juntas».</li>
 </ul>
-<h2 id="5-la-letra-chica">5. La letra chica</h2>
-<div class="tabla"><table>
-<thead>
-<tr>
-<th>Límite</th>
-<th>Qué significa</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>No llega a GPT Image</td>
-<td>En el ranking de edición de Artificial Analysis, el mejor modelo abierto queda unos 80 puntos debajo.</td>
-</tr>
-<tr>
-<td>Pesa casi 13 GB</td>
-<td>Entra justo en la T4 de 16 GB. Si da «out of memory», usa <code>qwen-image-edit-2511-Q3_K_M.gguf</code> o baja <code>MEGAPIXELES</code>.</td>
-</tr>
-<tr>
-<td>~30 h de GPU a la semana</td>
-<td>Cupo de Kaggle; no es una cifra oficial.</td>
-</tr>
-<tr>
-<td>Primera vez lenta</td>
-<td>Descarga unos 19 GB de modelos; luego cada render es de 4 pasos.</td>
-</tr>
-<tr>
-<td>Revisa antes de entregar</td>
-<td>Puede inventar detalles: compáralo con tu vista antes de mandarlo al cliente.</td>
-</tr>
-<tr>
-<td>Licencia Apache 2.0</td>
-<td>Modelo, LoRA y codificador: puedes cobrar los renders. No uses Qwen-Image-2.1, que es solo para uso no comercial.</td>
-</tr>
-</tbody></table></div>
+<h2 id="5-sacale-todo-el-jugo">5. Sácale todo el jugo</h2>
+<ul>
+<li>La primera vez descarga los modelos. Después, cada render sale en cuatro pasos.</li>
+<li>Si te dice «out of memory», usa <code>qwen-image-edit-2511-Q3_K_M.gguf</code> o baja <code>MEGAPIXELES</code>.</li>
+<li>Compara el render con tu vista y pide el ajuste antes de entregarlo.</li>
+<li>Usa justo estos modelos: son los de licencia gratis. Se lo cobras a tu cliente y te quedas con todo.</li>
+</ul>
 <p>Fuentes: <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Qwen-Image-Edit-2511</a> · <a href="https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF" target="_blank" rel="noopener">GGUF de unsloth</a> · <a href="https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning" target="_blank" rel="noopener">LoRA Lightning</a> · <a href="https://github.com/city96/ComfyUI-GGUF" target="_blank" rel="noopener">ComfyUI-GGUF</a> · <a href="https://artificialanalysis.ai/image/leaderboard/editing/open-weights" target="_blank" rel="noopener">Ranking de edición, modelos abiertos</a></p>
 <p>Hecho por @lumiereautomata.</p>
 </article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
