@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Guía PASOS · una escena en Blender con Claude, en 8 prompts · Lumière Autómata</title>
-<meta name="description" content="Los 8 prompts para armar una escena en Blender con Claude, en orden, y el script completo de la calle del reel.">
+<meta name="description" content="Los 8 prompts para armar una escena en Blender con Claude, en orden, y un script para arrancar ya.">
 <meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
-<meta property="og:title" content="Guía PASOS · una escena en Blender con Claude, en 8 prompts"><meta property="og:description" content="Los 8 prompts para armar una escena en Blender con Claude, en orden, y el script completo de la calle del reel.">
+<meta property="og:title" content="Guía PASOS · una escena en Blender con Claude, en 8 prompts"><meta property="og:description" content="Los 8 prompts para armar una escena en Blender con Claude, en orden, y un script para arrancar ya.">
 <meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/pasos/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1220">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,65 +44,34 @@ footer a{color:var(--ink)}
 .lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
 <body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste PASOS</span></header>
 <h1>Guía PASOS · una escena en Blender con Claude, en 8 prompts</h1>
-<article><p>Así se hizo la calle del reel: Claude Code escribió el código en Python y Blender lo corrió en una laptop. Sin fotos ni texturas bajadas.</p>
-<p>Lo que corrimos completo es el script, que está al final. Los 8 prompts piden lo mismo, paso por paso; tu resultado va a variar, así que revisa cada render antes de seguir.</p>
+<article><p>De bloques grises a escena de película. Ocho prompts, uno por mensaje, en este orden.</p>
 <h2 id="antes-de-empezar">Antes de empezar</h2>
 <ul>
-<li>Instala <a href="https://www.blender.org/download/" target="_blank" rel="noopener">Blender</a>, que es gratis. Usamos la versión 4.5.</li>
+<li>Instala <a href="https://www.blender.org/download/" target="_blank" rel="noopener">Blender</a>, que es gratis.</li>
 <li>Ten Claude Code. Si usas Claude en el chat, copia el script que te dé y córrelo tú.</li>
 <li>Para correr un script sin abrir la ventana de Blender: <code>blender -b -P escena.py</code>.</li>
 </ul>
 <p><strong>La regla:</strong> un prompt por mensaje. Mira el render. Si algo está mal, corrígelo en ese paso y no al final.</p>
 <h2 id="1">1 · Bloques</h2>
-<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Escribe un script de Blender en Python que arme una calle de 140 m con edificios a los dos lados. Solo bloques grises, sin detalle. Pon la cámara a 1,65 m, al centro de la calle, mirando al fondo, en vertical 1080×1920. Renderiza un cuadro.</code></pre></div>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Escribe un script de Blender en Python que arme una calle angosta de pueblo mexicano, con edificios de distintas alturas a los dos lados y la torre de una iglesia al fondo. Marca también dónde van un coche, una bici, una banca y los postes. Solo bloques grises, sin detalle. Pon la cámara a 1,65 m, al centro de la calle, mirando al fondo, en vertical 1080×1920. Renderiza un cuadro.</code></pre></div>
 <h2 id="2">2 · Modelo</h2>
-<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Ahora modela cada pieza: ventanas con marco, balcones con barandal en los pisos de arriba, una cornisa, una puerta por edificio y postes de luz. Todo sigue gris.</code></pre></div>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Ahora modela cada pieza: ventanas con marco y contraventanas, balcones con barandal de herrería, cornisas, puertas de madera con arco, tejas, faroles, cables, macetas con bugambilias, toldos, el coche, la bici, la banca y un empedrado piedra por piedra. Todo sigue gris.</code></pre></div>
 <h2 id="3">3 · Color</h2>
-<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Ponle a cada fachada un color plano de colonia (terracota, mostaza, añil, rosa, verde, crema). Sin luz todavía: solo el color.</code></pre></div>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Ponle a cada fachada un color plano de colonia (terracota, mostaza, añil, rosa, verde, crema), bugambilias magenta, tejas naranjas y el coche turquesa. Sin luz todavía: solo el color.</code></pre></div>
 <h2 id="4">4 · Textura</h2>
-<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Ponle textura con nodos, sin imágenes: grano al asfalto, ladrillo a una de cada tres fachadas y relieve a la cantera.</code></pre></div>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Ponle textura con nodos, sin imágenes: piedra áspera al empedrado, cal manchada y despostillada a las fachadas, ladrillo donde se cayó el aplanado, veta a la madera y relieve a la cantera.</code></pre></div>
 <h2 id="5">5 · Materiales</h2>
-<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Define qué brilla y qué es mate: vidrio que refleja, herrería un poco metálica, asfalto mate. Agrega 9 charcos que reflejen como espejo.</code></pre></div>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Define qué brilla y qué es mate: vidrio que refleja, herrería un poco metálica, coche brillante y muros mates. Moja el empedrado y agrega charcos que reflejen las fachadas como espejo.</code></pre></div>
 <h2 id="6">6 · Cielo</h2>
-<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Cambia el fondo por un cielo físico (Nishita) de atardecer.</code></pre></div>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Cambia el fondo por un cielo de atardecer con nubes grandes en naranja, rosa y violeta, y deja que los charcos lo reflejen.</code></pre></div>
 <h2 id="7">7 · Sol</h2>
-<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Pon el sol bajo, a 6 grados, al fondo de la calle, con luz cálida, para que las sombras se alarguen hacia la cámara.</code></pre></div>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Pon el sol bajo, a 6 grados, detrás de la torre, al fondo de la calle, con luz cálida, para que las sombras se alarguen hacia la cámara. Prende los faroles y algunas ventanas.</code></pre></div>
 <h2 id="8">8 · Aire</h2>
 <div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Agrega vapor ligero: una caja de volumen sobre la calle (no en el mundo, porque en EEVEE se come el cielo), con dispersión hacia adelante para que se vean los rayos de sol.</code></pre></div>
-<h2 id="el-script-completo-de-la-calle">El script completo de la calle</h2>
-<p>Si prefieres empezar por lo que ya funciona, descarga <a href="https://arqjorgeml1204.github.io/lumiere-guias/pasos/calle_8_pasos.py" target="_blank" rel="noopener">calle_8_pasos.py</a> y córrelo:</p>
+<h2 id="un-script-para-arrancar-ya">Un script para arrancar ya</h2>
+<p>Si prefieres empezar con una calle sencilla ya armada, descarga <a href="https://arqjorgeml1204.github.io/lumiere-guias/pasos/calle_8_pasos.py" target="_blank" rel="noopener">calle_8_pasos.py</a> y córrelo:</p>
 <div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>blender -b -P calle_8_pasos.py -- mi_calle 1-8</code></pre></div>
 <p>Deja los ocho renders en la carpeta <code>mi_calle</code>. Luego pídele a Claude que cambie los colores, los edificios o la hora.</p>
-<h2 id="lo-que-salio">Lo que salió</h2>
-<div class="tabla"><table>
-<thead>
-<tr>
-<th></th>
-<th>Paso 1</th>
-<th>Paso 8</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Edificios</td>
-<td>28</td>
-<td>28</td>
-</tr>
-<tr>
-<td>Triángulos</td>
-<td>362</td>
-<td>25 708</td>
-</tr>
-<tr>
-<td>Materiales</td>
-<td>3</td>
-<td>37</td>
-</tr>
-<tr>
-<td>Imágenes bajadas</td>
-<td>0</td>
-<td>0</td>
-</tr>
-</tbody></table></div>
 <h2 id="si-algo-sale-mal">Si algo sale mal</h2>
 <ul>
 <li><strong>El paso 8 sale negro:</strong> la niebla quedó en el mundo y se come el cielo. Pide que la mueva a una caja de volumen que cubra solo la calle.</li>

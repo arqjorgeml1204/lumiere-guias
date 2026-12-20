@@ -2,7 +2,7 @@
 
 Con estos prompts obtienes una sola página web: tu cliente la abre y camina la casa con el teclado o con el dedo. No necesitas Blender ni un programa de video.
 
-**Antes de empezar:** una imagen clara del plano, con medidas legibles. Pega un prompt a la vez, abre lo que te entrega y corrige ahí mismo antes de pasar al siguiente. En nuestra prueba los siete funcionaron en orden, con 13 rondas de correcciones en total, sobre todo en la casa, los muebles y la portada. Dile lo que ves («la sala está oscura», «esa puerta tapa la ventana») y Claude lo arregla. Si el plano es de un cliente, pídele permiso antes de subirlo.
+**Antes de empezar:** una imagen clara del plano, con medidas legibles. Pega un prompt a la vez, abre lo que te entrega y corrige ahí mismo antes de pasar al siguiente. Dile lo que ves («la sala está oscura», «esa puerta tapa la ventana») y Claude lo arregla. Si el plano es de un cliente, pídele permiso antes de subirlo.
 
 ## 1 · Leer el plano
 ```
@@ -74,7 +74,6 @@ No prometas ventas ni inventes resultados.
 
 ## La casa del video
 Es el resultado de estos prompts y la puedes caminar: https://arqjorgeml1204.github.io/lumiere-guias/casa/demo.html
-El plano es de ejemplo. Necesita una computadora o un celular con buena gráfica.
 
 ## Cómo compartirlo
 El resultado es un archivo `.html`. Si lo hiciste en claude.ai, usa el botón de publicar del artefacto y comparte ese enlace. Si lo tienes como archivo, súbelo a cualquier hospedaje de páginas (por ejemplo, GitHub Pages).

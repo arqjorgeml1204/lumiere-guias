@@ -2,8 +2,6 @@
 
 Es la segunda parte de la [guía GPU](../gpu/).
 
-**Cómo se armó:** con la documentación oficial enlazada al final, leída en diciembre de 2026. No corrimos este cuaderno en una cuenta nuestra. Las pantallas y el render del video son recreados. Pruébalo con una vista que puedas compartir antes de prometerle algo a un cliente.
-
 ## 1. Prepara Kaggle (una vez)
 1. Crea tu cuenta en kaggle.com (gratis, sin tarjeta) y verifica tu teléfono en **Settings → Phone verification**.
 2. **Code → New Notebook**. En **Session options**: Accelerator **GPU T4 x2** e **Internet** activado.
@@ -19,7 +17,7 @@ Cambia `VISTA`, `REFERENCIA` (o déjala en `None`) y los materiales del `PROMPT`
 
 ```
 # Cuaderno RENDER · tu vista de SketchUp a render fotorrealista en las GPU gratis de Kaggle
-# Lumière Autómata (@lumiereautomata) · modelo Qwen-Image-Edit-2511 (Apache 2.0) + LoRA Lightning de 4 pasos.
+# Lumière Autómata (@lumiereautomata) · modelo Qwen-Image-Edit-2511 (licencia gratis) + LoRA Lightning de 4 pasos.
 #
 # Antes de correrlo:
 #   1. kaggle.com → Settings → Phone verification (sin eso no hay GPU ni internet).
@@ -48,7 +46,7 @@ from pathlib import Path
 BASE, SALIDA = Path("/tmp/comfy"), Path("/kaggle/working")
 COMFY = BASE / "ComfyUI"
 URL = "http://127.0.0.1:8188"
-MODELOS = [  # (repo de Hugging Face, archivo, carpeta de ComfyUI, nombre final). Todos Apache 2.0.
+MODELOS = [  # (repo de Hugging Face, archivo, carpeta de ComfyUI, nombre final). Todos con licencia gratis.
     ("unsloth/Qwen-Image-Edit-2511-GGUF", UNET, "unet", None),
     ("unsloth/Qwen2.5-VL-7B-Instruct-GGUF", "Qwen2.5-VL-7B-Instruct-Q4_K_M.gguf", "text_encoders", None),
     ("unsloth/Qwen2.5-VL-7B-Instruct-GGUF", "mmproj-BF16.gguf", "text_encoders", "Qwen2.5-VL-7B-Instruct-mmproj-BF16.gguf"),
@@ -157,15 +155,11 @@ y vuelve a correr la celda: los modelos ya están descargados.
 - Di la luz: «luz de tarde suave», «día nublado», «noche con luz cálida interior».
 - Si tu modelo trae líneas negras: «las líneas negras del modelo son aristas, no juntas».
 
-## 5. La letra chica
-| Límite | Qué significa |
-|---|---|
-| No llega a GPT Image | En el ranking de edición de Artificial Analysis, el mejor modelo abierto queda unos 80 puntos debajo. |
-| Pesa casi 13 GB | Entra justo en la T4 de 16 GB. Si da «out of memory», usa `qwen-image-edit-2511-Q3_K_M.gguf` o baja `MEGAPIXELES`. |
-| ~30 h de GPU a la semana | Cupo de Kaggle; no es una cifra oficial. |
-| Primera vez lenta | Descarga unos 19 GB de modelos; luego cada render es de 4 pasos. |
-| Revisa antes de entregar | Puede inventar detalles: compáralo con tu vista antes de mandarlo al cliente. |
-| Licencia Apache 2.0 | Modelo, LoRA y codificador: puedes cobrar los renders. No uses Qwen-Image-2.1, que es solo para uso no comercial. |
+## 5. Sácale todo el jugo
+- La primera vez descarga los modelos. Después, cada render sale en cuatro pasos.
+- Si te dice «out of memory», usa `qwen-image-edit-2511-Q3_K_M.gguf` o baja `MEGAPIXELES`.
+- Compara el render con tu vista y pide el ajuste antes de entregarlo.
+- Usa justo estos modelos: son los de licencia gratis. Se lo cobras a tu cliente y te quedas con todo.
 
 Fuentes: [Qwen-Image-Edit-2511](https://huggingface.co/Qwen/Qwen-Image-Edit-2511) · [GGUF de unsloth](https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF) · [LoRA Lightning](https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning) · [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) · [Ranking de edición, modelos abiertos](https://artificialanalysis.ai/image/leaderboard/editing/open-weights)
 

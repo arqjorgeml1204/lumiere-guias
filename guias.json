@@ -241,7 +241,7 @@
   "reel": "P072",
   "portada": "portadas/P072_portada.png",
   "ogY": 980,
-  "descripcion": "Los 8 prompts para armar una escena en Blender con Claude, en orden, y el script completo de la calle del reel."
+  "descripcion": "Los 8 prompts para armar una escena en Blender con Claude, en orden, y un script para arrancar ya."
  },
  {
   "slug": "sitios",
@@ -249,7 +249,7 @@
   "reel": "P074",
   "portada": "portadas/P074_portada.png",
   "ogY": 980,
-  "descripcion": "Tres sitios con tokens de IA gratis cada día, con sus límites revisados y la letra chica de cada uno."
+  "descripcion": "Tres sitios con tokens de IA gratis cada día, con los enlaces listos para entrar."
  },
  {
   "slug": "siglas",
@@ -273,7 +273,7 @@
   "reel": "P065",
   "portada": "portadas/P065_portada.png",
   "ogY": 980,
-  "descripcion": "El cuaderno para hacer video con IA en las GPU gratis de Kaggle, listo para pegar, con sus límites."
+  "descripcion": "El cuaderno para hacer video con IA en las GPU gratis de Kaggle, listo para pegar."
  },
  {
   "slug": "render",
@@ -281,7 +281,7 @@
   "reel": "P066",
   "portada": "portadas/P066_portada.png",
   "ogY": 980,
-  "descripcion": "El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales y la letra chica."
+  "descripcion": "El cuaderno para pasar tu vista de SketchUp a render en Kaggle, con el prompt de materiales."
  },
  {
   "slug": "local",
@@ -297,6 +297,6 @@
   "reel": "P073",
   "portada": "portadas/P073_portada.png",
   "ogY": 980,
-  "descripcion": "Cómo prender Claude Duet, los artefactos como app, Proyectos y Explore, con el plan que pide cada una."
+  "descripcion": "Cómo prender Claude Duet, los artefactos como app, Proyectos y Explore, paso a paso."
  }
 ]

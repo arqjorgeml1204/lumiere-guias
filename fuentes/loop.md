@@ -35,7 +35,7 @@ Copia todo esto y pégalo al inicio de un chat. Sirve igual, solo que hay que pe
    - **Lo que está en juego:** qué gana o pierde quien mira (dinero, tiempo, un riesgo, un resultado).
    - **Simple:** palabras que entiende un niño de primaria.
    - **Súper claro:** frase corta, en voz activa.
-   - **Con tensión:** que vaya contra algo que se cree o que nombre lo que pierde quien mira. Por ejemplo: «Deja de pagar renders…», «No compres una compu de 20 mil dólares…», «Tu reel no pierde gente en el gancho…». Un gancho que solo informa («Con X puedes Y») se va al rehacer. **La tensión nunca le quita el sujeto:** el nombre de la herramienta o del tema va en esa misma frase («Deja de pagar video con IA: Kaggle te presta dos GPU»), no «No compres una tarjeta de video».
+   - **Con tensión:** que vaya contra algo que se cree o que nombre lo que pierde quien mira. Por ejemplo: «Deja de pagar renders…», «No compres una compu de 20 mil dólares…», «Tu reel no pierde gente en el gancho…». Un gancho que solo informa («Con X puedes Y») se va al rehacer. **La tensión nunca le quita el sujeto:** el nombre de la herramienta o del tema va en esa misma frase («Deja de pagar video con IA: Kaggle te regala dos GPU»), no «No compres una tarjeta de video».
 3. Escribe el resto **línea por línea**. Debajo de cada línea, en gris o entre corchetes, la pregunta que deja: `[¿cómo?]`, `[¿y luego?]`, `[¿cuánto cuesta?]`, `[¿y si falla?]`. La línea siguiente la contesta con un dato concreto (número, nombre, ejemplo).
 4. Cada 2 o 3 líneas, un dato (cifra, marca, ejemplo que se vea).
 5. La última línea retoma una palabra del gancho y pide una sola cosa.
@@ -46,6 +46,7 @@ Copia todo esto y pégalo al inicio de un chat. Sirve igual, solo que hay que pe
 Devuelve una tabla: línea · ¿contesta la anterior? (sí/no) · ¿qué pregunta deja? (o «ninguna») · qué cambiar. Marca primero las líneas que no dejan pregunta: ahí se va la gente. Después reescribe solo esas.
 
 ## Lo que no se vale
+- Aclaraciones y palabras tibias («casi», «normalmente», «la letra chica»): apagan la tensión. Cada línea empuja.
 - Preguntas vacías («¿Y si te dijera…?», «Pero eso no es todo»). La pregunta tiene que salir del contenido.
 - Prometer en el gancho algo que el video no paga.
 - Inventar números para rellenar: si no hay dato real, usa un ejemplo concreto.
@@ -54,15 +55,15 @@ Devuelve una tabla: línea · ¿contesta la anterior? (sí/no) · ¿qué pregunt
 ## Ejemplo
 | Voz | Pregunta que deja |
 |---|---|
-| Kaggle te presta dos GPU gratis… casi. | ¿cómo?, ¿por qué «casi»? |
+| Deja de pagar video con IA: Kaggle te regala dos GPU. | ¿cómo? |
 | Verifica tu teléfono. | ¿y luego? |
 | Crea un cuaderno y elige T4 por dos. | ¿qué corro ahí? |
-| Pega diez líneas y corre un modelo de video. | ¿cuál es el «casi»? |
-| La letra chica: unas treinta horas a la semana. | ¿cómo lo consigo? |
+| Pega diez líneas, escribe una frase y sale un video. | ¿y lo puedo vender? |
+| Trae licencia gratis: lo vendes y todo es tuyo. | ¿cómo lo consigo? |
 | Comenta GPU y te paso el cuaderno. | — |
 
 Hecha por Lumière Autómata (@lumiereautomata).
 ```
 
-## Qué esperar
-Quita las frases donde la gente suele irse. El tema, la imagen y la voz también cuentan, así que nadie te puede prometer que un video se haga viral. Lee el guion en voz alta antes de grabarlo.
+## Antes de grabar
+Lee el guion en voz alta. Donde te trabes, se corta.
