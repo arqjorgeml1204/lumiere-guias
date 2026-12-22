@@ -87,7 +87,7 @@ for (const g of guias) {
     // Vista previa del link (1200×630): el titular de la portada del reel.
     execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", portada, "-vf", `scale=1080:1920,crop=1080:567:0:${g.ogY ?? 245},scale=1200:630`, "-q:v", "4", join(dir, "og.jpg")]);
     og = `${BASE}/${g.slug}/og.jpg`;
-  }
+  } else if (existsSync(join(dir, "og.jpg"))) og = `${BASE}/${g.slug}/og.jpg`;  // sin la portada en esta copia (no vive en el repo): se queda la vista previa ya hecha
   const cuerpo = `<header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste ${esc(g.palabra)}</span></header>
 <h1>${esc(titulo)}</h1>${g.intro ? `<p class="intro">${esc(g.intro)}</p>` : ""}
 <article>${marked.parse(md).replace(/<table>/g, '<div class="tabla"><table>').replace(/<\/table>/g, "</table></div>")}</article>`;
