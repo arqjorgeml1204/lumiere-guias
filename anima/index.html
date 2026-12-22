@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía ANIMA · Tu foto con personajes animados · Lumière Autómata</title>
+<meta name="description" content="Los prompts de ChatGPT y Gemini para poner personajes animados encima de tu foto.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía ANIMA · Tu foto con personajes animados"><meta property="og:description" content="Los prompts de ChatGPT y Gemini para poner personajes animados encima de tu foto.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/anima/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste ANIMA</span></header>
+<h1>Guía ANIMA · Tu foto con personajes animados</h1>
+<article><p>Una foto tuya, un personaje dibujado encima y se mueve. Dos herramientas: <strong>ChatGPT</strong> dibuja y <strong>Gemini</strong> anima. Aquí van los prompts, listos para pegar.</p>
+<h2 id="1">1 · Elige la foto</h2>
+<ul>
+<li>Horizontal.</li>
+<li>Con espacio libre: cielo, agua, banqueta o una pared.</li>
+<li>Con buena luz y sin gente en primer plano.</li>
+</ul>
+<h2 id="2">2 · Tu personaje en caricatura</h2>
+<p>En ChatGPT, adjunta tu foto (o la de tu personaje) y pega:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Usa la foto adjunta solo como referencia de la cara. Crea una ficha de personaje en caricatura 2D plana de la misma persona: contorno oscuro grueso, colores planos con sombra suave tipo cel, estilo de libro ilustrado amable. Conserva el color y el peinado del cabello, el color de ojos y los lentes si los tiene. Vista de frente y de lado, cuerpo completo, con camisa a cuadros y overol de mezclilla. Fondo blanco liso. Sin texto.</code></pre></div>
+<p>Guarda esa ficha. Te sirve para todas tus fotos.</p>
+<h2 id="3">3 · El personaje encima de tu foto</h2>
+<p>En ChatGPT, adjunta primero tu foto y después la ficha:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>La primera imagen es una foto real: no cambies nada de la foto (lugar, luz, colores, encuadre ni personas). Encima, dibuja en el mismo estilo 2D de la segunda imagen a mi personaje sentado en el borde de la azotea, con las piernas colgando. Agrega un sol con cara sonriente, tres pájaros de una línea y nubes de trazo blanco en el cielo. Los dibujos llevan contorno oscuro grueso y colores planos; la foto sigue siendo foto. Misma proporción y tamaño que la foto. Sin texto.</code></pre></div>
+<p>Cambia «sentado en el borde de la azotea» por lo que quieras que haga.</p>
+<h2 id="4">4 · Que se mueva</h2>
+<p>En Gemini, elige <strong>Video</strong>, adjunta la imagen del paso 3 y pega:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Haz un video a partir de esta imagen. Solo se mueven los dibujos 2D; la foto de fondo se queda quieta y sigue siendo foto real, sin redibujarla ni cambiarle el estilo. Mi personaje balancea los pies, parpadea y voltea a ver el cielo; el sol dibujado parpadea; los pájaros dibujados aletean y cruzan el cielo; las nubes de trazo blanco se mueven despacio. Los dibujos se quedan en 2D plano con contorno oscuro grueso. Cámara fija. Sin texto en pantalla. Sonido ambiente suave.</code></pre></div>
+<p>Empieza siempre con «Haz un video a partir de esta imagen». Con esa frase Gemini sabe que quieres video y se pone a trabajar.</p>
+<h2 id="5">5 · Tres escenas para copiar</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Tu foto</th>
+<th>El personaje</th>
+<th>Lo que cobra vida</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Trajinera en Xochimilco</td>
+<td>Sentado en la punta, saludando</td>
+<td>Nubes de trazo blanco y una flor de cempasúchil con cara</td>
+</tr>
+<tr>
+<td>Mercado con papel picado</td>
+<td>Asomado entre los colores, señalando un puesto</td>
+<td>Un elote con cara que brinca</td>
+</tr>
+<tr>
+<td>Calle del Centro</td>
+<td>Caminando con un café de olla</td>
+<td>Dos pájaros y un sol con cara</td>
+</tr>
+</tbody></table></div>
+<h2 id="6">6 · Arriba lo nuevo, abajo tu foto</h2>
+<p>En CapCut, lienzo vertical 9:16. El video va arriba, tu foto original abajo y el texto encima. Pídeselo a Claude así:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Tengo un video horizontal y una foto horizontal del mismo lugar. Arma un video vertical de 1080x1920: el video arriba, la foto abajo, una etiqueta que diga «TU FOTO» en medio y un título de 4 palabras arriba. Que dure 3 segundos por escena.</code></pre></div>
+<h2 id="si-algo-sale-raro">Si algo sale raro</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Qué pasa</th>
+<th>Qué le escribes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ChatGPT te cambia la foto</td>
+<td>«Repite. La foto se queda idéntica, solo agrega el dibujo encima»</td>
+</tr>
+<tr>
+<td>Se mueve el fondo</td>
+<td>«Repite con la foto congelada. Solo se mueven los dibujos»</td>
+</tr>
+<tr>
+<td>El personaje se vuelve realista</td>
+<td>«Repite. El personaje es caricatura 2D plana con contorno grueso»</td>
+</tr>
+</tbody></table></div>
+<p>Fuentes: <a href="https://support.google.com/gemini/answer/16126339" target="_blank" rel="noopener">Gemini · generar videos con fotos</a> · prompts probados por Lumière Autómata el 22 de diciembre de 2026.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>

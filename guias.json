@@ -322,5 +322,13 @@
   "portada": "portadas/P055_portada.png",
   "ogY": 930,
   "descripcion": "Las carpetas, los prompts y el agente para que Claude Code edite tus videos."
+ },
+ {
+  "slug": "anima",
+  "palabra": "ANIMA",
+  "reel": "S002",
+  "portada": "portadas/S002_portada.png",
+  "ogY": 230,
+  "descripcion": "Los prompts de ChatGPT y Gemini para poner personajes animados encima de tu foto."
  }
 ]
