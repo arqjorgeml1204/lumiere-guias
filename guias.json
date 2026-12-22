@@ -314,5 +314,13 @@
   "portada": "portadas/P075_portada.png",
   "ogY": 980,
   "descripcion": "El prompt que revisa las 5 puertas del login que te hizo la IA y te dice cómo cerrarlas."
+ },
+ {
+  "slug": "editor",
+  "palabra": "EDITOR",
+  "reel": "P055",
+  "portada": "portadas/P055_portada.png",
+  "ogY": 930,
+  "descripcion": "Las carpetas, los prompts y el agente para que Claude Code edite tus videos."
  }
 ]
