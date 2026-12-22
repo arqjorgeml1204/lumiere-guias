@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía LOGIN · cierra las 5 puertas del login que te hizo la IA · Lumière Autómata</title>
+<meta name="description" content="El prompt que revisa las 5 puertas del login que te hizo la IA y te dice cómo cerrarlas.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía LOGIN · cierra las 5 puertas del login que te hizo la IA"><meta property="og:description" content="El prompt que revisa las 5 puertas del login que te hizo la IA y te dice cómo cerrarlas.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/login/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste LOGIN</span></header>
+<h1>Guía LOGIN · cierra las 5 puertas del login que te hizo la IA</h1>
+<article><p>La IA te arma un login que funciona. También le funciona a quien se quiere meter. Pega este prompt y te dice cuál de las cinco puertas dejaste abierta, en qué archivo y con qué cambio se cierra.</p>
+<h2 id="el-prompt-que-revisa-las-cinco">El prompt que revisa las cinco</h2>
+<p>Ábrelo en Claude Code dentro de tu proyecto, o pégalo en Claude o ChatGPT con el código de tu login.</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Eres revisor de seguridad. Revisa el login de mi app (código abajo o en este proyecto) contra estos 5 puntos.
+Para cada uno responde: CUMPLE / NO CUMPLE / NO SE PUEDE SABER, la línea o archivo donde lo viste y el cambio exacto para arreglarlo.
+
+1. Rol en el servidor: ¿cada ruta de admin revisa el rol en el backend? Busca roles o permisos que se lean del navegador (localStorage, cookies sin firmar, campos ocultos, el body de la petición) y se crean sin volver a consultarlos en el servidor.
+2. Código de un solo uso (OTP o enlace mágico): ¿vence en minutos, se invalida al usarse, se bloquea tras pocos intentos fallidos y no se guarda en texto plano?
+3. Sesión: ¿el token va en una cookie HttpOnly, Secure y SameSite (no en localStorage)? ¿Vence? ¿Se invalida en el servidor al cerrar sesión y al cambiar la contraseña?
+4. Límite de intentos: ¿hay rate limiting en login, registro, recuperación de contraseña y envío de códigos, por IP y por cuenta?
+5. Contraseñas: ¿se exigen 15 caracteres o más cuando la contraseña es el único factor (8 si hay segundo factor), sin reglas de símbolos obligatorios? ¿Se rechazan contraseñas filtradas (por ejemplo, con la API de Have I Been Pwned por k-anonimato)? ¿Se guardan con Argon2id o bcrypt, nunca en texto plano ni con MD5 o SHA sin sal?
+
+Si ves una llave o una contraseña escrita en el código, dime el archivo y la línea sin copiarla, y cómo sacarla de ahí.
+Al final, ordena lo que NO CUMPLE de más grave a menos grave y dame el primer cambio que debo hacer hoy.
+No inventes: si algo no está en el código, di NO SE PUEDE SABER.</code></pre></div>
+<h2 id="las-cinco-puertas">Las cinco puertas</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Puerta</th>
+<th>Así entran</th>
+<th>Así se cierra</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rol</td>
+<td>Cambian «usuario» por «admin» con F12</td>
+<td>El servidor revisa el rol en cada petición</td>
+</tr>
+<tr>
+<td>Código</td>
+<td>Reusan un código viejo</td>
+<td>Vence en minutos y sirve una vez</td>
+</tr>
+<tr>
+<td>Sesión</td>
+<td>Un script lee el token de localStorage</td>
+<td>Cookie HttpOnly, Secure y SameSite</td>
+</tr>
+<tr>
+<td>Intentos</td>
+<td>Un bot prueba contraseñas toda la noche</td>
+<td>Límite por IP y por cuenta</td>
+</tr>
+<tr>
+<td>Contraseña</td>
+<td>«gato1» sale en la primera lista filtrada</td>
+<td>15 caracteres o más, guardada con Argon2id o bcrypt</td>
+</tr>
+</tbody></table></div>
+<h2 id="pidele-que-lo-arregle">Pídele que lo arregle</h2>
+<p>Cuando tengas la lista, pega esto en el mismo chat:</p>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Arregla el primer NO CUMPLE de tu lista. Cambia solo lo necesario, explícame cada archivo que tocas en una línea y escribe una prueba que falle con el código viejo y pase con el nuevo. Cuando la prueba pase, espera a que te diga «sigue» para ir al siguiente.</code></pre></div>
+<h2 id="compruebalo-tu-en-dos-minutos">Compruébalo tú en dos minutos</h2>
+<ol>
+<li>Entra con una cuenta normal, copia la dirección de tu página de admin y ábrela. Si carga, la puerta 1 está abierta.</li>
+<li>Equivócate de contraseña diez veces seguidas. Si te sigue dejando intentar, la 4 está abierta.</li>
+<li>Abre F12, Aplicación, Almacenamiento local. Si ves tu token, la 3 está abierta.</li>
+</ol>
+<p>Fuentes: <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html" target="_blank" rel="noopener">OWASP, autenticación</a>, <a href="https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html" target="_blank" rel="noopener">OWASP, sesiones</a> y <a href="https://pages.nist.gov/800-63-4/sp800-63b.html" target="_blank" rel="noopener">NIST SP 800-63B-4</a>.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>

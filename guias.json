@@ -298,5 +298,21 @@
   "portada": "portadas/P073_portada.png",
   "ogY": 980,
   "descripcion": "Cómo prender Claude Duet, los artefactos como app, Proyectos y Explore, paso a paso."
+ },
+ {
+  "slug": "muebles",
+  "palabra": "MUEBLES",
+  "reel": "P079",
+  "portada": "portadas/P079_portada.png",
+  "ogY": 980,
+  "descripcion": "El prompt para que los muebles caigan del techo en el video de tu depa vacío, con cuatro estilos."
+ },
+ {
+  "slug": "login",
+  "palabra": "LOGIN",
+  "reel": "P075",
+  "portada": "portadas/P075_portada.png",
+  "ogY": 980,
+  "descripcion": "El prompt que revisa las 5 puertas del login que te hizo la IA y te dice cómo cerrarlas."
  }
 ]
