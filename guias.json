@@ -330,5 +330,53 @@
   "portada": "portadas/S002_portada.png",
   "ogY": 230,
   "descripcion": "Los prompts de ChatGPT y Gemini para poner personajes animados encima de tu foto."
+ },
+ {
+  "slug": "terreno",
+  "palabra": "TERRENO",
+  "reel": "P060",
+  "portada": "portadas/P060_portada.png",
+  "ogY": 980,
+  "descripcion": "Los nueve prompts para enseñar la casa sobre tu terreno con una foto: fachada, planta, noche de tormenta, instalaciones, sala, alberca y video."
+ },
+ {
+  "slug": "sala",
+  "palabra": "SALA",
+  "reel": "P061",
+  "portada": "portadas/P061_portada.png",
+  "ogY": 980,
+  "descripcion": "Los prompts para amueblar tu obra gris con una foto: sala, comedor, sillas, florero y el sofá en rojo, azul o verde."
+ },
+ {
+  "slug": "depa",
+  "palabra": "DEPA",
+  "reel": "P063",
+  "portada": "portadas/P063_portada.png",
+  "ogY": 980,
+  "descripcion": "Cómo grabar tu obra y los prompts para que la sala, el recibidor y la recámara se amueblen solos mientras caminas."
+ },
+ {
+  "slug": "noche",
+  "palabra": "NOCHE",
+  "reel": "P064",
+  "portada": "portadas/P064_portada.png",
+  "ogY": 980,
+  "descripcion": "Las instrucciones para contratar a tu primer agente de la madrugada: el del reporte, la de los gastos y el de WhatsApp."
+ },
+ {
+  "slug": "planos",
+  "palabra": "PLANOS",
+  "reel": "DIA17",
+  "portada": "portadas/DIA17_portada.png",
+  "ogY": 980,
+  "descripcion": "La skill gratis que escribe los planos de tu app antes de programar, y los cuatro prompts para el navegador."
+ },
+ {
+  "slug": "papel",
+  "palabra": "PAPEL",
+  "reel": "P005",
+  "portada": "portadas/P005_portada.jpg",
+  "ogY": 95,
+  "descripcion": "Los prompts para hacerte de papel con tu misma cara y animarte en stop motion."
  }
 ]
