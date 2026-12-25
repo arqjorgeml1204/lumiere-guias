@@ -378,5 +378,77 @@
   "portada": "portadas/P005_portada.jpg",
   "ogY": 95,
   "descripcion": "Los prompts para hacerte de papel con tu misma cara y animarte en stop motion."
+ },
+ {
+  "slug": "pagos",
+  "palabra": "PAGOS",
+  "reel": "P080",
+  "portada": "portadas/P080_portada.png",
+  "ogY": 230,
+  "descripcion": "El prompt que revisa tu sistema de pagos con Stripe y tapa las 5 fugas: precio en el navegador, cobro doble, avisos falsos, tarjeta vencida y ventas sin recibo."
+ },
+ {
+  "slug": "pantalla",
+  "palabra": "PANTALLA",
+  "reel": "P081",
+  "portada": "portadas/P081_portada.png",
+  "ogY": 230,
+  "descripcion": "El prompt que encuentra las cinco señales de «la hizo una IA» en tu página y las cambia una por una."
+ },
+ {
+  "slug": "llave",
+  "palabra": "LLAVE",
+  "reel": "P082",
+  "portada": "portadas/P082_portada.png",
+  "ogY": 230,
+  "descripcion": "El prompt que encuentra las llaves que subiste a GitHub, en el código y en el historial, y deja la nueva bien guardada."
+ },
+ {
+  "slug": "etapas",
+  "palabra": "ETAPAS",
+  "reel": "P084",
+  "portada": "portadas/P084_portada.png",
+  "ogY": 230,
+  "descripcion": "Los cinco mensajes para que Claude construya tu app en orden: terreno, cimientos, muros, instalaciones y pintura."
+ },
+ {
+  "slug": "reglas",
+  "palabra": "REGLAS",
+  "reel": "P085",
+  "portada": "portadas/P085_portada.png",
+  "ogY": 230,
+  "descripcion": "La plantilla de CLAUDE.md para que Claude deje de preguntarte lo mismo todos los días."
+ },
+ {
+  "slug": "copia",
+  "palabra": "COPIA",
+  "reel": "P086",
+  "portada": "portadas/P086_portada.png",
+  "ogY": 230,
+  "descripcion": "Los prompts de los cuatro niveles: copia diaria, en otro lado, base de pruebas y simulacro de rescate."
+ },
+ {
+  "slug": "precio",
+  "palabra": "PRECIO",
+  "reel": "P087",
+  "portada": "portadas/P087_portada.png",
+  "ogY": 230,
+  "descripcion": "La hoja de Excel que dice cuánto pierde tu cliente al año y en cuántos meses se paga tu app."
+ },
+ {
+  "slug": "interroga",
+  "palabra": "INTERROGA",
+  "reel": "P088",
+  "portada": "portadas/P088_portada.png",
+  "ogY": 230,
+  "descripcion": "Las cinco preguntas para pegar cada vez que Claude dice «listo, ya funciona»."
+ },
+ {
+  "slug": "alcance",
+  "palabra": "ALCANCE",
+  "reel": "P089",
+  "portada": "portadas/P089_portada.png",
+  "ogY": 230,
+  "descripcion": "Las cuatro líneas para tu cotización y los mensajes para contestar el «es un cambiecito»."
  }
 ]

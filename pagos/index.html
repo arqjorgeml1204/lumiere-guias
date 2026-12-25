@@ -45,7 +45,7 @@ footer a{color:var(--ink)}
 <body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste PAGOS</span></header>
 <h1>Guía PAGOS · El prompt que tapa las 5 fugas de tu app que cobra</h1>
 <article><p>Te la mando porque comentaste <strong>PAGOS</strong>. Si tu app ya cobra con tarjeta, estas son las 5 fugas que más se repiten, y el prompt para que Claude las revise una por una en tu proyecto.</p>
-<h2>Las 5 fugas</h2>
+<h2 id="las-5-fugas">Las 5 fugas</h2>
 <ul>
 <li><strong>El precio viaja en el navegador.</strong> Alguien cambia 1,900 por 1 peso y se lleva tu plan anual. Que el precio salga siempre de tu servidor.</li>
 <li><strong>Cobras doble.</strong> Stripe te manda el mismo aviso dos veces y tu app cree que es otro cliente. Anota el número de cada aviso; si ya lo viste, a la basura.</li>
@@ -53,7 +53,7 @@ footer a{color:var(--ink)}
 <li><strong>Tarjeta vencida.</strong> Venció en marzo y en junio el cliente sigue usando todo.</li>
 <li><strong>Ventas sin recibo.</strong> La quinta te la encuentra tu contador: cuarenta ventas sin recibo.</li>
 </ul>
-<h2>EL PROMPT (cópialo tal cual en Claude, con tu proyecto abierto)</h2>
+<h2 id="el-prompt-copialo-tal-cual-en-claude-con-tu-proyecto-abierto">EL PROMPT (cópialo tal cual en Claude, con tu proyecto abierto)</h2>
 <div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Revisa mi sistema de pagos con Stripe y dime, una por una, si tengo estas 5 fugas. No cambies código todavía: primero el reporte, con el archivo y la línea de cada hallazgo.
 
 1. PRECIO EN EL NAVEGADOR: ¿el monto que se cobra viene del cliente (frontend) o lo define mi servidor? Debe salir siempre del servidor, desde mi catálogo de precios.
@@ -63,13 +63,12 @@ footer a{color:var(--ink)}
 5. RECIBOS: ¿cada venta genera su recibo/factura y queda registrada para contabilidad?
 
 Para cada fuga dime: ¿la tengo sí o no?, dónde está, y el arreglo mínimo. Al final, ordénalas de más a menos urgente.</code></pre></div>
-<h2>Qué hacer con el reporte</h2>
+<h2 id="que-hacer-con-el-reporte">Qué hacer con el reporte</h2>
 <ul>
 <li>Pídele que arregle una fuga a la vez, empezando por la más urgente.</li>
 <li>Prueba cada arreglo con un pago de prueba de Stripe antes de subirlo.</li>
 <li>La firma (fuga 3) y el precio (fuga 1) son las que te pueden costar dinero hoy: esas primero.</li>
 </ul>
-<p>Hecho por Lumière Autómata · @lumiereautomata</p>
 </article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
 var t=b.parentNode.querySelector('code').innerText;
 function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}

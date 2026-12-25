@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía COPIA · Los prompts de los cuatro niveles para no perder tu base de datos · Lumière Autómata</title>
+<meta name="description" content="Los prompts de los cuatro niveles: copia diaria, en otro lado, base de pruebas y simulacro de rescate.">
+<meta property="og:site_name" content="Lumière Autómata"><meta property="og:type" content="article">
+<meta property="og:title" content="Guía COPIA · Los prompts de los cuatro niveles para no perder tu base de datos"><meta property="og:description" content="Los prompts de los cuatro niveles: copia diaria, en otro lado, base de pruebas y simulacro de rescate.">
+<meta property="og:image" content="https://arqjorgeml1204.github.io/lumiere-guias/copia/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0B1220;--card:#111A2C;--borde:#24314A;--ink:#E8ECF3;--suave:#9AA8BD;--acento:#F59E0B;--teal:#2DD4BF;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.envoltura{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.marca{color:var(--ink);text-decoration:none;font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.5px;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.pastilla{font-size:13px;font-weight:700;color:#111;background:var(--acento);border-radius:999px;padding:5px 12px;letter-spacing:.3px}
+h1{font:400 clamp(30px,8vw,46px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin:4px 0 14px}
+h1 em{font-style:normal;color:var(--acento)}
+.intro{color:var(--suave);margin:0 0 22px}
+h2{font-size:20px;line-height:1.3;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--borde)}
+h3{font-size:17px;margin:22px 0 8px}
+p,li{overflow-wrap:anywhere}
+a{color:var(--teal)}
+strong{color:#fff}
+code{font:500 .9em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#0A0F1A;border:1px solid var(--borde);border-radius:6px;padding:1px 6px}
+.prompt{position:relative;margin:12px 0 16px}
+.prompt pre{margin:0;background:#0A0F1A;border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:12px;padding:44px 14px 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt pre code{background:none;border:0;padding:0;font-size:14.5px;line-height:1.55;color:#DCE3EE}
+.copiar{position:absolute;top:8px;right:8px;font:700 14px/1 Inter,system-ui,sans-serif;color:#111;background:var(--acento);border:0;border-radius:8px;padding:9px 14px;cursor:pointer}
+.copiar.ok{background:var(--teal)}
+.tabla{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.4}
+th,td{border:1px solid var(--borde);padding:6px 7px;text-align:left;vertical-align:top;overflow-wrap:normal;hyphens:auto}
+th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--borde);margin:34px 0 14px}
+blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid var(--teal);background:var(--card);border-radius:0 10px 10px 0}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer a{color:var(--ink)}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{margin:0 0 12px}
+.lista a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--borde);border-radius:14px;padding:14px 16px}
+.lista b{display:inline-block;color:#111;background:var(--acento);border-radius:6px;padding:1px 8px;margin-right:8px;font-size:13px}</style></head>
+<body><div class="envoltura"><header><a class="marca" href="../">Lumière <span>Autómata</span></a><span class="pastilla">Comentaste COPIA</span></header>
+<h1>Guía COPIA · Los prompts de los cuatro niveles para no perder tu base de datos</h1>
+<article><p>Te la mando porque comentaste <strong>COPIA</strong>. Pégalos en orden, con tu proyecto abierto en Claude Code. El jefe final es el nivel 4: ahí pierden todos.</p>
+<h2 id="nivel-1-una-copia-diaria-sola">Nivel 1 · Una copia diaria, sola</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Quiero una copia automática de mi base de datos cada día, sin que yo me acuerde.
+
+Primero dime qué base uso, dónde vive y si mi plan ya hace copias: cada cuánto, cuántos días las guarda y cómo se recuperan.
+Si no hay copias automáticas, prográmalas para las 3 de la mañana. Cada archivo lleva la fecha en el nombre y se guardan las últimas 30.
+Si una copia falla o pesa menos de la mitad que la anterior, que me llegue un aviso.
+Usa una cuenta de solo lectura para sacar la copia. Las contraseñas van en variables de entorno, nunca en el código.
+Enséñame el plan antes de hacerlo.</code></pre></div>
+<h2 id="nivel-2-la-copia-vive-en-otro-lado">Nivel 2 · La copia vive en otro lado</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Mi copia no puede vivir en el mismo servicio que mi base de datos.
+
+Manda cada copia, cifrada, a otro proveedor: [Google Drive, Cloudflare R2, Amazon S3 o Backblaze].
+Incluye también los archivos que suben mis usuarios: fotos, PDF y facturas.
+La cuenta que sube copias puede agregar archivos y no puede borrarlos.
+Dime dónde guardo la clave del cifrado para que no se pierda junto con lo demás.
+Al terminar, enséñame la copia de hoy en el otro lugar: nombre, fecha y tamaño.</code></pre></div>
+<h2 id="nivel-3-una-base-para-jugar-y-otra-para-trabajar">Nivel 3 · Una base para jugar y otra para trabajar</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Separa mi app en dos ambientes: pruebas y producción, cada uno con su propia base de datos y sus propias llaves.
+
+1. Crea la base de pruebas con la misma estructura y datos inventados, sin datos de mis clientes.
+2. Mi computadora y tú trabajan solo con la de pruebas.
+3. Escribe en CLAUDE.md: «Nunca te conectes a producción. Todo cambio de base de datos se prueba primero en pruebas y se guarda como migración».
+4. Pon un letrero visible que diga PRUEBAS cuando la app esté en ese ambiente.
+5. Bloquea los comandos que borran o reinician la base si apuntan a producción.
+
+Dime cómo compruebo yo, en un minuto, a cuál estoy conectado.</code></pre></div>
+<h2 id="nivel-4-el-jefe-final-revivir">Nivel 4 · El jefe final: revivir</h2>
+<div class="prompt"><button type="button" class="copiar">Copiar</button><pre><code>Vamos a hacer un simulacro. Borra la base de PRUEBAS y recupérala con la última copia.
+
+Antes de borrar, enséñame a qué base estás conectado y espera a que yo escriba BORRA PRUEBAS.
+Anota el tiempo desde que se borra hasta que la app vuelve a funcionar.
+Después compara: cuántas tablas y cuántos registros había en la copia y cuántos hay ahora, y abre los últimos cinco pedidos para ver que estén completos.
+Escribe RESCATE.md con los pasos exactos, para que cualquiera de mi equipo lo haga sin ti.</code></pre></div>
+<h2 id="tu-tarjeta-de-puntos">Tu tarjeta de puntos</h2>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Lo pasaste si</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Hay una copia de hoy y tú no hiciste nada</td>
+</tr>
+<tr>
+<td>2</td>
+<td>La copia está en otra empresa, con otra contraseña</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Claude no puede tocar la base de tus clientes</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Reviviste en menos de 10 minutos</td>
+</tr>
+</tbody></table></div>
+<p>Este viernes a las 6 haz el simulacro. Después, uno cada tres meses.</p>
+</article><footer>Hecho por <a href="https://lumiereautomata.com" target="_blank" rel="noopener">Lumière Autómata</a>. Si te sirvió, sígueme en Instagram: <a href="https://www.instagram.com/lumiereautomata/" target="_blank" rel="noopener">@lumiereautomata</a>.</footer></div><script>document.querySelectorAll('.copiar').forEach(function(b){b.addEventListener('click',function(){
+var t=b.parentNode.querySelector('code').innerText;
+function listo(){b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)}
+function respaldo(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');listo()}catch(e){}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(listo,respaldo)}else{respaldo()}})});</script></body></html>
